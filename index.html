@@ -1,19 +1,20 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-phos="green">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ayush Khandelwal — Security Engineer & Data Scientist at Google</title>
-  <meta name="description" content="Ayush Khandelwal is a Security Software Engineer & Data Scientist at Google. TEDx speaker, MIT panelist, UMass commencement speaker, hackathon champion, and published researcher with 474 Google Scholar citations.">
+  <title>Ayush Khandelwal — AI Search Security Engineer at Google</title>
+  <meta name="description" content="Ayush Khandelwal is a Software Engineer on AI Search Security at Google, working with DeepMind on multimodal RAG poisoning defenses and adversarial red teaming. TEDx speaker, published in PNAS & Nature.">
   <meta name="author" content="Ayush Khandelwal">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://ayushkhd.com/">
+  <meta name="theme-color" content="#050807">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ayushkhd.com/">
-  <meta property="og:title" content="Ayush Khandelwal — Security Engineer & Data Scientist at Google">
-  <meta property="og:description" content="Security Software Engineer & Data Scientist at Google. TEDx speaker. 6+ hackathon wins. 474 Scholar citations. Published in PNAS & Nature.">
+  <meta property="og:title" content="Ayush Khandelwal — AI Search Security Engineer at Google">
+  <meta property="og:description" content="Software Engineer, AI Search Security at Google with DeepMind. Multimodal RAG poisoning defenses, adversarial red teaming. TEDx speaker. Published in PNAS & Nature.">
   <meta property="og:image" content="https://ayushkhd.com/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -24,8 +25,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ayushkhd">
   <meta name="twitter:creator" content="@ayushkhd">
-  <meta name="twitter:title" content="Ayush Khandelwal — Security Engineer & Data Scientist at Google">
-  <meta name="twitter:description" content="Security Software Engineer at Google. TEDx speaker. 6+ hackathon wins. Published in PNAS & Nature.">
+  <meta name="twitter:title" content="Ayush Khandelwal — AI Search Security Engineer at Google">
+  <meta name="twitter:description" content="Software Engineer, AI Search Security at Google with DeepMind. TEDx speaker. Published in PNAS & Nature.">
   <meta name="twitter:image" content="https://ayushkhd.com/assets/og-image.png">
 
   <!-- Favicon -->
@@ -34,8 +35,8 @@
   <!-- Fonts — non-render-blocking -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"></noscript>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;800&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@400;800&family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap"></noscript>
 
   <!-- JSON-LD -->
   <script type="application/ld+json">
@@ -46,7 +47,7 @@
         "@type": "Person",
         "@id": "https://ayushkhd.com/#person",
         "name": "Ayush Khandelwal",
-        "jobTitle": "Security Software Engineer & Data Scientist",
+        "jobTitle": "Software Engineer, AI Search Security",
         "worksFor": { "@type": "Organization", "name": "Google", "url": "https://google.com" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Massachusetts Amherst" },
         "url": "https://ayushkhd.com/",
@@ -71,429 +72,572 @@
 
   <style>
     /* =========================================================
-       TOKENS
+       PHOSPHOR TOKENS
     ========================================================= */
     :root {
-      --bg: #F9F9F7;
-      --surface: #FFFFFF;
-      --text-primary: #0D0D0D;
-      --text-secondary: #555555;
-      --accent: #0066FF;
-      --accent-hover: #0052CC;
-      --border: #E5E5E5;
-      --sans: 'Inter', system-ui, -apple-system, sans-serif;
-      --mono: 'JetBrains Mono', 'Fira Code', monospace;
-      --xs: 0.75rem;
-      --sm: 0.875rem;
-      --base: 1rem;
-      --lg: 1.25rem;
-      --xl: 1.563rem;
-      --2xl: 1.953rem;
-      --3xl: 2.441rem;
-      --radius: 6px;
-      --t: 150ms ease;
+      --bg: #050807;
+      --bg-elev: #090f0b;
+      --bg-panel: #0b120d;
+      --phos: #41ff6b;
+      --phos-dim: #2fae4e;
+      --phos-faint: rgba(65, 255, 107, 0.08);
+      --phos-glow: rgba(65, 255, 107, 0.35);
+      --text: #a8bfaa;
+      --text-bright: #dcefdd;
+      --text-dim: #5d7361;
+      --border: #1b2b1e;
+      --border-bright: #2c4630;
+      --danger: #ff5f56;
+      --warn: #ffbd2e;
+      --ok: #27c93f;
+      --display: 'Martian Mono', 'Courier New', monospace;
+      --mono: 'IBM Plex Mono', 'Courier New', monospace;
+      --t: 160ms ease;
     }
-    [data-theme="dark"] {
-      --bg: #0C0C0C; --surface: #141414;
-      --text-primary: #F0F0EE; --text-secondary: #808080;
-      --accent: #4D8FFF; --accent-hover: #6BA3FF;
-      --border: #252525;
+    [data-phos="amber"] {
+      --bg: #080604;
+      --bg-elev: #0f0c07;
+      --bg-panel: #120e08;
+      --phos: #ffb000;
+      --phos-dim: #b87f0a;
+      --phos-faint: rgba(255, 176, 0, 0.08);
+      --phos-glow: rgba(255, 176, 0, 0.35);
+      --text: #c2b394;
+      --text-bright: #f0e6cf;
+      --text-dim: #7d7057;
+      --border: #2b2212;
+      --border-bright: #46381c;
     }
 
     /* =========================================================
        RESET
     ========================================================= */
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
     body {
-      font-family: var(--sans);
-      font-size: var(--base);
-      line-height: 1.7;
-      color: var(--text-primary);
-      background: var(--bg);
-      transition: background var(--t), color var(--t);
+      font-family: var(--mono);
+      font-size: 0.9375rem;
+      line-height: 1.75;
+      color: var(--text);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 120% 90% at 50% -10%, var(--phos-faint), transparent 60%);
+      background-repeat: no-repeat;
       -webkit-font-smoothing: antialiased;
+      transition: background-color var(--t), color var(--t);
+      overflow-x: hidden;
     }
-    a { color: var(--accent); text-decoration: none; transition: color var(--t); }
-    a:hover { color: var(--accent-hover); text-decoration: underline; }
+    ::selection { background: var(--phos); color: var(--bg); }
+    a { color: var(--phos); text-decoration: none; transition: color var(--t), text-shadow var(--t); }
+    a:hover { text-shadow: 0 0 10px var(--phos-glow); text-decoration: underline; text-underline-offset: 3px; }
     a:focus-visible, button:focus-visible {
-      outline: 2px solid var(--accent); outline-offset: 3px; border-radius: var(--radius);
+      outline: 1.5px solid var(--phos); outline-offset: 3px;
     }
     img { max-width: 100%; height: auto; }
+
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: var(--bg); }
+    ::-webkit-scrollbar-thumb { background: var(--border-bright); border: 2px solid var(--bg); }
+    ::-webkit-scrollbar-thumb:hover { background: var(--phos-dim); }
+
+    /* =========================================================
+       CRT OVERLAYS
+    ========================================================= */
+    .crt-scanlines {
+      position: fixed; inset: 0; z-index: 9990; pointer-events: none;
+      background: repeating-linear-gradient(
+        to bottom,
+        transparent 0, transparent 2px,
+        rgba(0, 0, 0, 0.22) 3px, rgba(0, 0, 0, 0.22) 4px
+      );
+      opacity: 0.5;
+    }
+    .crt-vignette {
+      position: fixed; inset: 0; z-index: 9991; pointer-events: none;
+      background: radial-gradient(ellipse 130% 130% at 50% 50%, transparent 60%, rgba(0,0,0,0.42) 100%);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .crt-scanlines { animation: flicker 8s infinite; }
+      @keyframes flicker {
+        0%, 100% { opacity: 0.5; }
+        92% { opacity: 0.5; }
+        93% { opacity: 0.34; }
+        94% { opacity: 0.52; }
+        96% { opacity: 0.4; }
+        97% { opacity: 0.5; }
+      }
+    }
 
     /* =========================================================
        SKIP LINK
     ========================================================= */
     .skip-link {
       position: absolute; top: -100%; left: 1rem;
-      padding: 0.5rem 1rem; background: var(--accent); color: #fff;
-      font-size: var(--sm); font-weight: 600;
-      border-radius: 0 0 var(--radius) var(--radius);
-      z-index: 9999; transition: top var(--t);
+      padding: 0.5rem 1rem; background: var(--phos); color: var(--bg);
+      font-size: 0.8125rem; font-weight: 600; z-index: 9999; transition: top var(--t);
     }
-    .skip-link:focus { top: 0; }
+    .skip-link:focus { top: 0; text-decoration: none; }
 
     /* =========================================================
        LAYOUT
     ========================================================= */
-    .container { max-width: 720px; margin: 0 auto; padding: 0 1.5rem; }
-    section { padding: 5.5rem 0; border-top: 1px solid var(--border); }
+    .container { max-width: 860px; margin: 0 auto; padding: 0 1.5rem; }
+    section { padding: 5rem 0; }
 
     /* =========================================================
        NAV
     ========================================================= */
     nav {
       position: sticky; top: 0; z-index: 100;
-      background: var(--bg);
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
       border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      transition: background var(--t);
     }
     .nav-inner {
-      max-width: 720px; margin: 0 auto; padding: 0 1.5rem;
-      height: 52px; display: flex; align-items: center;
-      justify-content: space-between; gap: 2rem;
+      max-width: 860px; margin: 0 auto; padding: 0 1.5rem;
+      height: 56px; display: flex; align-items: center;
+      justify-content: space-between; gap: 1.5rem;
     }
     .nav-brand {
-      font-size: var(--sm); font-weight: 700; color: var(--text-primary);
-      text-decoration: none; letter-spacing: -0.02em;
+      font-size: 0.8125rem; font-weight: 600; color: var(--phos);
+      letter-spacing: 0.02em; white-space: nowrap;
     }
-    .nav-brand:hover { color: var(--accent); text-decoration: none; }
-    .nav-links { display: flex; align-items: center; gap: 1.5rem; list-style: none; }
-    .nav-links a {
-      font-size: var(--sm); color: var(--text-secondary);
-      text-decoration: none; transition: color var(--t);
+    .nav-brand:hover { text-decoration: none; }
+    .nav-brand .path { color: var(--text-dim); }
+    .nav-links { display: flex; align-items: center; gap: 1.4rem; list-style: none; }
+    .nav-links a { font-size: 0.8125rem; color: var(--text-dim); }
+    .nav-links a::before { content: "./"; opacity: 0; transition: opacity var(--t); }
+    .nav-links a:hover { color: var(--phos); text-decoration: none; }
+    .nav-links a:hover::before { opacity: 1; }
+    .phos-btn {
+      background: none; border: 1px solid var(--border-bright);
+      color: var(--phos); cursor: pointer;
+      padding: 0.3rem 0.65rem; font-size: 0.6875rem; font-family: var(--mono);
+      letter-spacing: 0.04em;
+      transition: border-color var(--t), box-shadow var(--t), color var(--t);
     }
-    .nav-links a:hover { color: var(--text-primary); text-decoration: none; }
-    .theme-btn {
-      background: none; border: 1px solid var(--border); border-radius: var(--radius);
-      color: var(--text-secondary); cursor: pointer;
-      padding: 0.25rem 0.55rem; font-size: var(--xs); font-family: var(--mono);
-      transition: color var(--t), border-color var(--t);
-    }
-    .theme-btn:hover { color: var(--text-primary); border-color: var(--text-secondary); }
-    @media (max-width: 767px) { .nav-links { display: none; } }
+    .phos-btn:hover { border-color: var(--phos-dim); box-shadow: 0 0 12px var(--phos-faint), inset 0 0 12px var(--phos-faint); }
+    @media (max-width: 860px) { .nav-links { display: none; } }
 
     /* =========================================================
        HERO
     ========================================================= */
-    #hero { padding: 5rem 0; border-top: none; }
+    #hero { padding: 4.5rem 0 5rem; }
 
-    .hero-layout {
-      display: grid;
-      grid-template-columns: 1fr 172px;
-      gap: 2rem;
-      align-items: start;
+    .term {
+      border: 1px solid var(--border-bright);
+      background: var(--bg-panel);
+      box-shadow:
+        0 0 0 1px rgba(0,0,0,0.5),
+        0 0 44px var(--phos-faint),
+        0 24px 60px rgba(0,0,0,0.55);
+      margin-bottom: 3rem;
     }
-    @media (max-width: 580px) {
-      .hero-layout { grid-template-columns: 1fr; }
-      .hero-photo-col { order: -1; }
+    .term-bar {
+      display: flex; align-items: center; gap: 0.5rem;
+      padding: 0.6rem 0.9rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg-elev);
+    }
+    .term-dot { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; opacity: 0.9; }
+    .term-dot.r { background: var(--danger); }
+    .term-dot.y { background: var(--warn); }
+    .term-dot.g { background: var(--ok); }
+    .term-title {
+      flex: 1; text-align: center; font-size: 0.6875rem;
+      color: var(--text-dim); letter-spacing: 0.05em;
+      padding-right: 44px; /* balance the dots */
+    }
+    .term-body {
+      padding: 1.4rem 1.5rem 1.6rem;
+      font-size: 0.875rem;
+      line-height: 1.9;
+      min-height: 240px;
+    }
+    .term-line { white-space: pre-wrap; word-break: break-word; }
+    .term-line .prompt-sym { color: var(--phos); font-weight: 600; }
+    .term-line .cmd { color: var(--text-bright); }
+    .term-line .out { color: var(--text); }
+    .term-line .ok-tag { color: var(--ok); }
+    [data-phos="amber"] .term-line .ok-tag { color: var(--phos); }
+    .term-caret {
+      display: inline-block; width: 0.55em; height: 1.1em;
+      background: var(--phos); vertical-align: text-bottom;
+      box-shadow: 0 0 8px var(--phos-glow);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .term-caret { animation: blink 1.06s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
     }
 
-    .hero-photo-col { display: flex; justify-content: flex-end; padding-top: 0.25rem; }
-
-    .avatar-wrap {
-      position: relative;
-      width: 152px; height: 152px; flex-shrink: 0;
+    .hero-id {
+      display: grid; grid-template-columns: 1fr auto; gap: 2.5rem; align-items: end;
     }
-    .avatar-wrap::after {
-      content: '';
-      position: absolute; inset: -4px;
-      border-radius: 50%;
-      border: 1.5px solid var(--border);
-      pointer-events: none;
+    @media (max-width: 640px) {
+      .hero-id { grid-template-columns: 1fr; gap: 1.75rem; }
     }
-    .avatar {
-      width: 152px; height: 152px; border-radius: 50%;
-      object-fit: cover; object-position: center top;
-      display: block;
-      border: 3px solid var(--bg);
-      box-shadow: 0 0 0 1px var(--border);
-    }
-
-    @media (max-width: 580px) {
-      .hero-photo-col { justify-content: flex-start; }
-      .avatar-wrap, .avatar { width: 88px; height: 88px; }
-    }
-
-    .hero-badge {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      font-family: var(--mono); font-size: var(--xs);
-      color: var(--text-secondary); border: 1px solid var(--border);
-      border-radius: 100px; padding: 0.2rem 0.7rem; margin-bottom: 1.25rem;
-    }
-    .badge-dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: #34A853; flex-shrink: 0;
-      animation: pulse 2s ease-in-out infinite;
-    }
-    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.35} }
 
     h1 {
-      font-size: clamp(var(--2xl), 5vw, var(--3xl));
-      font-weight: 700; letter-spacing: -0.04em; line-height: 1.1;
-      color: var(--text-primary); margin-bottom: 0.75rem;
+      font-family: var(--display);
+      font-size: clamp(1.9rem, 6.4vw, 3.4rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.04;
+      color: var(--text-bright);
+      text-transform: uppercase;
+      margin-bottom: 1.1rem;
+      text-shadow: 0 0 24px var(--phos-faint);
     }
+    h1 .h1-accent { color: var(--phos); text-shadow: 0 0 18px var(--phos-glow); }
+
     .hero-tagline {
-      font-size: var(--sm); color: var(--text-secondary);
-      margin-bottom: 2rem; max-width: 440px; line-height: 1.65;
+      font-size: 0.9375rem; color: var(--text);
+      max-width: 54ch; margin-bottom: 1.9rem;
+    }
+    .hero-tagline strong { color: var(--text-bright); font-weight: 600; }
+
+    .hero-status {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.75rem; color: var(--text-dim);
+      border: 1px solid var(--border-bright);
+      padding: 0.25rem 0.75rem; margin-bottom: 1.5rem;
+      letter-spacing: 0.04em;
+    }
+    .status-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--ok); box-shadow: 0 0 8px var(--ok); flex-shrink: 0;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .status-dot { animation: pulse 2.2s ease-in-out infinite; }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
     }
 
-    .hero-stats {
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      gap: 1px; margin-bottom: 2rem;
-      border: 1px solid var(--border); border-radius: var(--radius);
-      overflow: hidden; background: var(--border);
-    }
-    .stat { padding: 1rem 0.875rem; background: var(--surface); }
-    .stat-value {
-      font-size: var(--xl); font-weight: 700; letter-spacing: -0.03em;
-      color: var(--text-primary); line-height: 1; margin-bottom: 0.2rem;
-    }
-    .stat-label { font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono); }
-
-    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; }
     .btn {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      padding: 0.575rem 1.1rem; border-radius: var(--radius);
-      font-size: var(--sm); font-weight: 600; text-decoration: none;
-      transition: background var(--t), color var(--t), border-color var(--t);
-      border: 1px solid transparent; cursor: pointer;
+      display: inline-flex; align-items: center;
+      padding: 0.6rem 1.2rem;
+      font-family: var(--mono); font-size: 0.8125rem; font-weight: 600;
+      letter-spacing: 0.03em;
+      border: 1px solid var(--phos-dim);
+      transition: background var(--t), color var(--t), box-shadow var(--t);
+      cursor: pointer;
     }
-    .btn-primary { background: var(--text-primary); color: var(--bg); border-color: var(--text-primary); }
-    .btn-primary:hover { background: var(--accent); border-color: var(--accent); color: #fff; text-decoration: none; }
-    .btn-secondary { background: transparent; color: var(--text-primary); border-color: var(--border); }
-    .btn-secondary:hover { border-color: var(--text-secondary); text-decoration: none; }
+    .btn::before { content: "["; margin-right: 0.5em; opacity: 0.6; }
+    .btn::after { content: "]"; margin-left: 0.5em; opacity: 0.6; }
+    .btn-primary { background: var(--phos); color: var(--bg); border-color: var(--phos); }
+    .btn-primary:hover {
+      background: transparent; color: var(--phos);
+      box-shadow: 0 0 18px var(--phos-faint), inset 0 0 18px var(--phos-faint);
+      text-decoration: none; text-shadow: none;
+    }
+    .btn-secondary { background: transparent; color: var(--phos); }
+    .btn-secondary:hover {
+      box-shadow: 0 0 18px var(--phos-faint), inset 0 0 18px var(--phos-faint);
+      text-decoration: none;
+    }
+
+    .hero-photo { position: relative; width: 148px; flex-shrink: 0; }
+    .hero-photo img {
+      display: block; width: 148px; height: 148px;
+      object-fit: cover; object-position: center top;
+      border: 1px solid var(--border-bright);
+      filter: grayscale(0.9) contrast(1.06) brightness(0.94) sepia(0.28) hue-rotate(66deg) saturate(1.5);
+    }
+    [data-phos="amber"] .hero-photo img { filter: grayscale(0.9) contrast(1.06) brightness(0.94) sepia(0.5) hue-rotate(-12deg) saturate(1.6); }
+    .hero-photo::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0,0,0,0.25) 2px 3px);
+    }
+    .hero-photo figcaption {
+      margin-top: 0.5rem; font-size: 0.6563rem; color: var(--text-dim);
+      letter-spacing: 0.05em;
+    }
+    @media (max-width: 640px) { .hero-photo { order: -1; } }
 
     /* =========================================================
        SECTION HEADERS
     ========================================================= */
-    .section-label {
-      font-family: var(--mono); font-size: var(--xs); color: var(--text-secondary);
-      letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.4rem;
+    .sec-head { margin-bottom: 2.5rem; }
+    .sec-prompt {
+      font-size: 0.8125rem; color: var(--text-dim); margin-bottom: 0.5rem;
+      letter-spacing: 0.02em;
     }
+    .sec-prompt .prompt-sym { color: var(--phos); font-weight: 600; }
+    .sec-prompt .cmd { color: var(--text); }
     h2 {
-      font-size: var(--xl); font-weight: 700; letter-spacing: -0.03em;
-      color: var(--text-primary); margin-bottom: 2.25rem;
+      font-family: var(--display);
+      font-size: clamp(1.25rem, 3.4vw, 1.7rem);
+      font-weight: 800; letter-spacing: -0.02em;
+      color: var(--text-bright); text-transform: uppercase;
+    }
+    h2::after { content: "_"; color: var(--phos); }
+
+    /* =========================================================
+       STACK STRIP
+    ========================================================= */
+    .stack {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      border: 1px solid var(--border); background: var(--bg-elev);
+      padding: 1rem 1.15rem;
+    }
+    .stack-chip {
+      font-size: 0.7188rem; color: var(--text);
+      border: 1px solid var(--border-bright);
+      padding: 0.12rem 0.5rem;
+      transition: color var(--t), border-color var(--t);
+    }
+    .stack-chip:hover { color: var(--phos); border-color: var(--phos-dim); }
+    .stack-label {
+      width: 100%; font-size: 0.6875rem; color: var(--text-dim);
+      letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 0.15rem;
     }
 
     /* =========================================================
-       TIMELINE
+       WORK LOG
     ========================================================= */
-    .timeline { display: flex; flex-direction: column; }
-    .timeline-item {
-      display: grid; grid-template-columns: 160px 1fr;
-      gap: 0 2rem; padding: 1.75rem 0;
-      border-top: 1px solid var(--border);
+    .worklog { border-left: 1px solid var(--border-bright); }
+    .work-item {
+      position: relative;
+      padding: 0 0 2.75rem 2rem;
     }
-    .timeline-item:first-child { border-top: none; }
-    .timeline-date {
-      font-family: var(--mono); font-size: var(--xs);
-      color: var(--text-secondary); padding-top: 0.2rem; line-height: 1.5;
+    .work-item:last-child { padding-bottom: 0.25rem; }
+    .work-item::before {
+      content: ""; position: absolute; left: -4.5px; top: 0.55em;
+      width: 8px; height: 8px; background: var(--bg);
+      border: 1.5px solid var(--phos-dim); border-radius: 50%;
     }
-    .timeline-content h3 {
-      font-size: var(--base); font-weight: 600; letter-spacing: -0.02em;
-      color: var(--text-primary); margin-bottom: 0.15rem;
+    .work-item.current::before { background: var(--phos); box-shadow: 0 0 10px var(--phos-glow); border-color: var(--phos); }
+    .work-date {
+      font-size: 0.6875rem; color: var(--text-dim); letter-spacing: 0.08em;
+      text-transform: uppercase; margin-bottom: 0.35rem;
     }
-    .timeline-org { font-size: var(--sm); color: var(--accent); margin-bottom: 0.65rem; font-weight: 500; }
-    .timeline-body { font-size: var(--sm); color: var(--text-secondary); line-height: 1.65; }
-    .timeline-body ul { list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
-    .timeline-body li::before { content: "→ "; color: var(--accent); font-size: var(--xs); }
-    .timeline-body a { font-size: inherit; }
-    @media (max-width: 580px) {
-      .timeline-item { grid-template-columns: 1fr; gap: 0.3rem; }
+    .work-item.current .work-date { color: var(--phos); }
+    .work-item h3 {
+      font-size: 1rem; font-weight: 600; color: var(--text-bright);
+      letter-spacing: -0.01em; line-height: 1.4;
+    }
+    .work-org { font-size: 0.8125rem; color: var(--phos-dim); margin-bottom: 0.7rem; }
+    .work-body { font-size: 0.8438rem; color: var(--text); }
+    .work-body ul { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; }
+    .work-body li { padding-left: 1.2rem; position: relative; }
+    .work-body li::before {
+      content: ">"; position: absolute; left: 0; color: var(--phos);
+      font-weight: 600;
     }
 
     /* =========================================================
        PROJECTS
     ========================================================= */
-    .projects-grid {
-      display: grid; grid-template-columns: repeat(2, 1fr);
-      gap: 1px; border: 1px solid var(--border);
-      border-radius: var(--radius); overflow: hidden; background: var(--border);
+    .proj-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem;
     }
-    .project-card {
-      background: var(--surface); padding: 1.375rem;
-      display: flex; flex-direction: column; gap: 0.55rem;
-      transition: background var(--t);
+    @media (max-width: 640px) { .proj-grid { grid-template-columns: 1fr; } }
+    .proj-card {
+      display: flex; flex-direction: column; gap: 0.6rem;
+      border: 1px solid var(--border);
+      background: var(--bg-elev);
+      padding: 1.25rem 1.3rem 1.35rem;
+      position: relative;
+      transition: border-color var(--t), box-shadow var(--t), transform var(--t);
     }
-    .project-card:hover { background: var(--bg); }
-    .project-header { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
-    .project-card h3 { font-size: var(--sm); font-weight: 600; letter-spacing: -0.01em; color: var(--text-primary); }
-    .project-badge {
-      font-family: var(--mono); font-size: 0.63rem; font-weight: 500;
-      color: #16a34a; background: rgba(22,163,74,.08);
-      border: 1px solid rgba(22,163,74,.18);
-      border-radius: 4px; padding: 0.1rem 0.4rem; white-space: nowrap; flex-shrink: 0;
+    .proj-card:hover {
+      border-color: var(--phos-dim);
+      box-shadow: 0 0 24px var(--phos-faint), inset 0 0 24px rgba(0,0,0,0.3);
+      transform: translateY(-2px);
     }
-    [data-theme="dark"] .project-badge { color: #4ade80; background: rgba(74,222,128,.07); border-color: rgba(74,222,128,.14); }
-    .project-card p { font-size: var(--sm); color: var(--text-secondary); line-height: 1.58; flex: 1; }
-    .project-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: auto; }
-    .tag {
-      font-family: var(--mono); font-size: 0.67rem;
-      color: var(--text-secondary); border: 1px solid var(--border);
-      border-radius: 4px; padding: 0.1rem 0.38rem;
+    .proj-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+    .proj-card h3 { font-size: 0.9063rem; font-weight: 600; color: var(--text-bright); letter-spacing: -0.01em; }
+    .proj-card h3::before { content: "$ "; color: var(--phos); }
+    .proj-badge {
+      font-size: 0.625rem; font-weight: 600; letter-spacing: 0.06em;
+      text-transform: uppercase; white-space: nowrap; flex-shrink: 0;
+      color: var(--phos); border: 1px solid var(--border-bright);
+      background: var(--phos-faint);
+      padding: 0.12rem 0.45rem;
     }
-    .project-link {
-      font-size: var(--xs); font-weight: 600; color: var(--accent);
-      display: inline-flex; align-items: center; gap: 0.25rem;
+    .proj-card p { font-size: 0.8125rem; color: var(--text); line-height: 1.65; flex: 1; }
+    .proj-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.15rem; }
+    .tag { font-size: 0.6875rem; color: var(--text-dim); }
+    .tag::before { content: "#"; color: var(--phos-dim); }
+    .proj-link {
+      font-size: 0.75rem; font-weight: 600; margin-top: 0.35rem;
+      align-self: flex-start;
     }
-    .project-link:hover { text-decoration: underline; }
-    @media (max-width: 580px) { .projects-grid { grid-template-columns: 1fr; } }
+    .proj-link::before { content: "-> "; }
 
     /* =========================================================
-       AWARDS
+       RECOGNITION
     ========================================================= */
-    .awards-list { display: flex; flex-direction: column; }
+    .award-list { border: 1px solid var(--border); background: var(--bg-elev); }
     .award-item {
-      display: grid; grid-template-columns: 80px 1fr;
-      gap: 0 1.5rem; padding: 1rem 0;
-      border-top: 1px solid var(--border); align-items: start;
+      display: grid; grid-template-columns: 64px 1fr auto;
+      gap: 1.25rem; align-items: baseline;
+      padding: 0.9rem 1.25rem;
+      border-top: 1px solid var(--border);
+      transition: background var(--t);
     }
     .award-item:first-child { border-top: none; }
-    .award-year { font-family: var(--mono); font-size: var(--xs); color: var(--text-secondary); padding-top: 0.1rem; }
-    .award-name { font-size: var(--sm); font-weight: 600; color: var(--text-primary); margin-bottom: 0.1rem; }
-    .award-org { font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono); }
-    @media (max-width: 480px) { .award-item { grid-template-columns: 1fr; gap: 0.2rem; } }
+    .award-item:hover { background: var(--phos-faint); }
+    .award-year { font-size: 0.75rem; color: var(--phos-dim); }
+    .award-name { font-size: 0.8438rem; font-weight: 600; color: var(--text-bright); }
+    .award-org { font-size: 0.7188rem; color: var(--text-dim); text-align: right; }
+    @media (max-width: 640px) {
+      .award-item { grid-template-columns: 64px 1fr; row-gap: 0.15rem; }
+      .award-org { grid-column: 2; text-align: left; }
+    }
 
     /* =========================================================
-       WRITING & TALKS
+       TALKS
     ========================================================= */
-    /* Two featured YouTube cards side by side */
     .talks-featured {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      overflow: hidden;
-      background: var(--border);
-      margin-bottom: 2rem;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem;
     }
-    @media (max-width: 580px) { .talks-featured { grid-template-columns: 1fr; } }
-
+    @media (max-width: 640px) { .talks-featured { grid-template-columns: 1fr; } }
     .talk-card {
       display: flex; flex-direction: column;
-      background: var(--surface);
-      text-decoration: none;
-      transition: background var(--t);
+      border: 1px solid var(--border); background: var(--bg-elev);
+      transition: border-color var(--t), box-shadow var(--t), transform var(--t);
     }
-    .talk-card:hover { background: var(--bg); text-decoration: none; }
-
-    .talk-thumb {
-      position: relative; aspect-ratio: 16/9;
-      background: #000; overflow: hidden;
+    .talk-card:hover {
+      border-color: var(--phos-dim); text-decoration: none;
+      box-shadow: 0 0 24px var(--phos-faint);
+      transform: translateY(-2px);
     }
+    .talk-thumb { position: relative; aspect-ratio: 16/9; background: #000; overflow: hidden; }
     .talk-thumb img {
-      width: 100%; height: 100%; object-fit: cover;
-      display: block; opacity: 0.88;
-      transition: opacity var(--t);
+      width: 100%; height: 100%; object-fit: cover; display: block;
+      filter: grayscale(0.85) contrast(1.05) brightness(0.85) sepia(0.3) hue-rotate(66deg) saturate(1.4);
+      transition: filter var(--t);
     }
-    .talk-card:hover .talk-thumb img { opacity: 1; }
-    .play-overlay {
-      position: absolute; inset: 0;
-      display: flex; align-items: center; justify-content: center;
-      pointer-events: none;
+    [data-phos="amber"] .talk-thumb img { filter: grayscale(0.85) contrast(1.05) brightness(0.85) sepia(0.5) hue-rotate(-12deg) saturate(1.5); }
+    .talk-card:hover .talk-thumb img { filter: none; }
+    .talk-thumb::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: repeating-linear-gradient(to bottom, transparent 0 2px, rgba(0,0,0,0.2) 2px 3px);
     }
-    .play-circle {
-      width: 40px; height: 40px; border-radius: 50%;
-      background: rgba(255,255,255,.9);
-      display: flex; align-items: center; justify-content: center;
+    .play-tag {
+      position: absolute; left: 0.7rem; bottom: 0.7rem; z-index: 2;
+      font-size: 0.6563rem; font-weight: 600; letter-spacing: 0.08em;
+      color: var(--phos); background: rgba(0,0,0,0.78);
+      border: 1px solid var(--border-bright);
+      padding: 0.18rem 0.5rem;
     }
-    .play-circle svg { margin-left: 3px; }
-
-    .talk-body { padding: 1.1rem 1.1rem 1.25rem; display: flex; flex-direction: column; gap: 0.35rem; }
+    .talk-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: 0.3rem; }
     .talk-event {
-      font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.06em;
-      text-transform: uppercase; color: var(--accent); font-weight: 600;
+      font-size: 0.6563rem; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--phos); font-weight: 600;
     }
-    .talk-title { font-size: var(--sm); font-weight: 600; color: var(--text-primary); letter-spacing: -0.01em; line-height: 1.35; }
-    .talk-meta { font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono); }
-    .talk-cta {
-      font-size: var(--xs); font-weight: 600; color: var(--accent);
-      display: inline-flex; align-items: center; gap: 0.25rem; margin-top: 0.15rem;
-    }
+    .talk-title { font-size: 0.875rem; font-weight: 600; color: var(--text-bright); line-height: 1.4; }
+    .talk-meta { font-size: 0.7188rem; color: var(--text-dim); }
 
-    /* Other talks list */
-    .writing-list { display: flex; flex-direction: column; }
-    .writing-item {
-      padding: 1rem 0; border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: auto 1fr;
-      gap: 0 0.875rem; align-items: start;
+    .talk-list { display: flex; flex-direction: column; }
+    .talk-row {
+      display: grid; grid-template-columns: 92px 1fr; gap: 1.25rem;
+      padding: 0.8rem 0; border-top: 1px solid var(--border); align-items: baseline;
     }
-    .writing-item:first-child { border-top: none; }
-    .writing-type {
-      font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.05em;
-      text-transform: uppercase; padding: 0.18rem 0.45rem;
-      border-radius: 4px; border: 1px solid var(--border);
-      color: var(--text-secondary); white-space: nowrap; margin-top: 0.1rem;
+    .talk-row:first-child { border-top: none; }
+    .talk-type {
+      font-size: 0.6563rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--phos-dim); font-weight: 600;
     }
-    .writing-content h3 { font-size: var(--sm); font-weight: 600; color: var(--text-primary); margin-bottom: 0.1rem; letter-spacing: -0.01em; }
-    .writing-meta { font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono); }
+    .talk-type::before { content: "["; opacity: 0.6; }
+    .talk-type::after { content: "]"; opacity: 0.6; }
+    .talk-row h3 { font-size: 0.8438rem; font-weight: 600; color: var(--text-bright); letter-spacing: -0.01em; }
+    .talk-row .meta { font-size: 0.7188rem; color: var(--text-dim); }
 
     /* =========================================================
        PUBLICATIONS
     ========================================================= */
-    .pubs-list { display: flex; flex-direction: column; margin-top: 2.5rem; }
+    .pub-list { display: flex; flex-direction: column; }
     .pub-item {
-      padding: 1rem 0; border-top: 1px solid var(--border);
-      display: grid; grid-template-columns: auto 1fr;
-      gap: 0 0.875rem; align-items: start;
+      display: grid; grid-template-columns: 92px 1fr; gap: 1.25rem;
+      padding: 0.9rem 0; border-top: 1px solid var(--border); align-items: baseline;
     }
     .pub-item:first-child { border-top: none; }
     .pub-type {
-      font-family: var(--mono); font-size: 0.63rem; letter-spacing: 0.05em;
-      text-transform: uppercase; padding: 0.18rem 0.45rem;
-      border-radius: 4px; border: 1px solid var(--border);
-      color: var(--text-secondary); white-space: nowrap; margin-top: 0.1rem;
+      font-size: 0.6563rem; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--phos-dim); font-weight: 600;
     }
-    .pub-content h3 { font-size: var(--sm); font-weight: 600; color: var(--text-primary); margin-bottom: 0.1rem; }
-    .pub-meta { font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono); }
-    .pub-link { font-size: var(--xs); color: var(--accent); font-weight: 600; }
-    .pub-link:hover { text-decoration: underline; }
+    .pub-type::before { content: "["; opacity: 0.6; }
+    .pub-type::after { content: "]"; opacity: 0.6; }
+    .pub-item h3 { font-size: 0.8438rem; font-weight: 600; color: var(--text-bright); letter-spacing: -0.01em; margin-bottom: 0.1rem; line-height: 1.5; }
+    .pub-meta { font-size: 0.7188rem; color: var(--text-dim); }
+    .pub-meta a { font-weight: 600; }
+    @media (max-width: 480px) {
+      .pub-item, .talk-row { grid-template-columns: 1fr; gap: 0.25rem; }
+    }
+
+    /* =========================================================
+       EDUCATION + LEADERSHIP
+    ========================================================= */
+    .panel {
+      border: 1px solid var(--border); background: var(--bg-elev);
+      padding: 1.5rem 1.6rem;
+    }
+    .panel + .panel { margin-top: 1rem; }
+    .panel h3 { font-size: 0.9375rem; font-weight: 600; color: var(--text-bright); }
+    .panel .panel-org { font-size: 0.8125rem; color: var(--phos-dim); margin-bottom: 0.8rem; }
+    .panel ul { list-style: none; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.8438rem; }
+    .panel li { padding-left: 1.2rem; position: relative; }
+    .panel li::before { content: ">"; position: absolute; left: 0; color: var(--phos); font-weight: 600; }
 
     /* =========================================================
        CONTACT
     ========================================================= */
     #contact { padding-bottom: 5.5rem; }
-    .contact-grid { display: flex; flex-wrap: wrap; gap: 0.55rem; }
-    .contact-link {
-      display: inline-flex; align-items: center; gap: 0.4rem;
-      padding: 0.575rem 1rem; border: 1px solid var(--border);
-      border-radius: var(--radius); font-size: var(--sm); font-weight: 500;
-      color: var(--text-primary); text-decoration: none;
-      transition: border-color var(--t), color var(--t);
+    .contact-intro { font-size: 0.875rem; color: var(--text); max-width: 46ch; margin-bottom: 1.8rem; }
+    .contact-list { display: flex; flex-direction: column; gap: 0.15rem; max-width: 520px; }
+    .contact-row {
+      display: grid; grid-template-columns: 110px 1fr; gap: 1rem;
+      padding: 0.55rem 0.75rem; align-items: baseline;
+      border: 1px solid transparent;
+      font-size: 0.8438rem;
+      transition: border-color var(--t), background var(--t);
     }
-    .contact-link:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+    .contact-row:hover { border-color: var(--border-bright); background: var(--phos-faint); text-decoration: none; }
+    .contact-key { color: var(--text-dim); font-size: 0.75rem; }
+    .contact-val { color: var(--phos); font-weight: 500; word-break: break-all; }
+    .contact-row:hover .contact-val { text-shadow: 0 0 10px var(--phos-glow); }
 
     /* =========================================================
        FOOTER
     ========================================================= */
-    footer { border-top: 1px solid var(--border); padding: 1.75rem 0; }
+    footer { border-top: 1px solid var(--border); padding: 1.8rem 0; }
     .footer-inner {
-      max-width: 720px; margin: 0 auto; padding: 0 1.5rem;
+      max-width: 860px; margin: 0 auto; padding: 0 1.5rem;
       display: flex; justify-content: space-between; align-items: center;
-      font-size: var(--xs); color: var(--text-secondary); font-family: var(--mono);
+      font-size: 0.7188rem; color: var(--text-dim);
     }
+    .footer-inner .exit { color: var(--phos-dim); }
     @media (max-width: 480px) { .footer-inner { flex-direction: column; gap: 0.4rem; text-align: center; } }
+
+    /* =========================================================
+       REVEAL ON SCROLL
+    ========================================================= */
+    @media (prefers-reduced-motion: no-preference) {
+      .reveal { opacity: 0; transform: translateY(14px); transition: opacity 500ms ease, transform 500ms ease; }
+      .reveal.in { opacity: 1; transform: none; }
+    }
   </style>
 </head>
 <body>
+  <div class="crt-scanlines" aria-hidden="true"></div>
+  <div class="crt-vignette" aria-hidden="true"></div>
+
   <a class="skip-link" href="#main">Skip to main content</a>
 
   <nav aria-label="Primary navigation">
     <div class="nav-inner">
-      <a href="#hero" class="nav-brand">Ayush Khandelwal</a>
+      <a href="#hero" class="nav-brand">ayush@khd<span class="path">:~$</span></a>
       <ul class="nav-links" role="list">
-        <li><a href="#work">Work</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#recognition">Recognition</a></li>
-        <li><a href="#writing">Writing</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#work">work</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#recognition">awards</a></li>
+        <li><a href="#talks">talks</a></li>
+        <li><a href="#publications">research</a></li>
+        <li><a href="#contact">contact</a></li>
       </ul>
-      <button class="theme-btn" id="theme-toggle" aria-label="Toggle dark mode">
-        <span id="theme-icon">dark</span>
-      </button>
+      <button class="phos-btn" id="phos-toggle" aria-label="Switch phosphor color theme">amber</button>
     </div>
   </nav>
 
@@ -504,55 +648,46 @@
     ======================================================= -->
     <section id="hero" aria-label="Introduction">
       <div class="container">
-        <div class="hero-layout">
 
-          <div class="hero-text">
-            <div class="hero-badge">
-              <span class="badge-dot" aria-hidden="true"></span>
-              Google · San Francisco
-            </div>
-
-            <h1>Ayush Khandelwal</h1>
-
-            <p class="hero-tagline">
-              Security Software Engineer &amp; Data Scientist at Google. TEDx speaker. Commencement speaker. Published in PNAS &amp; Nature. Building systems that protect AI at scale.
-            </p>
-
-            <div class="hero-stats" role="list" aria-label="Career highlights">
-              <div class="stat" role="listitem">
-                <div class="stat-value">6+</div>
-                <div class="stat-label">Hackathon wins</div>
-              </div>
-              <div class="stat" role="listitem">
-                <div class="stat-value">8</div>
-                <div class="stat-label">Talks &amp; panels</div>
-              </div>
-              <div class="stat" role="listitem">
-                <div class="stat-value">474</div>
-                <div class="stat-label">Scholar citations</div>
-              </div>
-            </div>
-
-            <div class="hero-cta">
-              <a href="#work" class="btn btn-primary">View my work</a>
-              <a href="#contact" class="btn btn-secondary">Get in touch</a>
-            </div>
+        <div class="term" role="presentation">
+          <div class="term-bar">
+            <span class="term-dot r" aria-hidden="true"></span>
+            <span class="term-dot y" aria-hidden="true"></span>
+            <span class="term-dot g" aria-hidden="true"></span>
+            <span class="term-title">ayush@google: ~/ai-search-security</span>
           </div>
-
-          <div class="hero-photo-col">
-            <div class="avatar-wrap">
-              <img
-                src="assets/photo.jpg"
-                alt="Ayush Khandelwal"
-                class="avatar"
-                width="152"
-                height="152"
-                loading="eager"
-              >
-            </div>
+          <div class="term-body" id="term-body">
+            <div class="term-line"><span class="prompt-sym">$</span> <span class="cmd">whoami</span></div>
+            <div class="term-line"><span class="out">ayush_khandelwal — software engineer, ai search security</span></div>
+            <div class="term-line"><span class="prompt-sym">$</span> <span class="cmd">cat /etc/mission</span></div>
+            <div class="term-line"><span class="out">keep Search honest when the web turns adversarial.</span></div>
+            <div class="term-line"><span class="prompt-sym">$</span> <span class="cmd">systemctl status ayush.service</span></div>
+            <div class="term-line"><span class="out">● <span class="ok-tag">active (running)</span> — Google × DeepMind, Mountain View</span></div>
+            <div class="term-line"><span class="prompt-sym">$</span> <span class="term-caret" aria-hidden="true"></span></div>
           </div>
-
         </div>
+
+        <div class="hero-id">
+          <div>
+            <div class="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              uptime: ai search security × deepmind · mountain view
+            </div>
+            <h1>Ayush<br><span class="h1-accent">Khandelwal</span></h1>
+            <p class="hero-tagline">
+              Lead engineer for <strong>multimodal RAG poisoning defenses</strong> across AI Overviews and AI Mode — shipping classifiers that protect result integrity across billions of queries a month, and building self-improving red-teaming systems that feed novel attack classes back into <strong>Gemini</strong> post-training. Published in <strong>PNAS</strong> &amp; <strong>Nature</strong>. TEDx speaker.
+            </p>
+            <div class="hero-cta">
+              <a href="#work" class="btn btn-primary">view work</a>
+              <a href="#contact" class="btn btn-secondary">get in touch</a>
+            </div>
+          </div>
+          <figure class="hero-photo">
+            <img src="assets/photo.jpg" alt="Ayush Khandelwal" width="148" height="148" loading="eager">
+            <figcaption>./assets/photo.jpg</figcaption>
+          </figure>
+        </div>
+
       </div>
     </section>
 
@@ -561,110 +696,102 @@
     ======================================================= -->
     <section id="work" aria-labelledby="work-heading">
       <div class="container">
-        <p class="section-label">Experience</p>
-        <h2 id="work-heading">Work</h2>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/experience $</span> <span class="cmd">tail -f career.log</span></p>
+          <h2 id="work-heading">Work</h2>
+        </div>
 
-        <div class="timeline" role="list">
+        <div class="worklog" role="list">
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2022-05">May 2022</time> —<br>Present
-            </div>
-            <div class="timeline-content">
-              <h3>Software Engineer</h3>
-              <p class="timeline-org">Google — Core Security / AI Search Security</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Leading end-to-end development of autonomous threat surface minimization for certificates on all Google data centers &amp; personal machines</li>
-                  <li>Build adversarial ML defenses and scanning pipelines protecting millions of model artifacts from supply chain attacks</li>
-                  <li>Published on the <a href="https://security.googleblog.com/2023/10/scaling-beyondcorp-with-ai-assisted.html" target="_blank" rel="noopener noreferrer">Google Security Blog</a>: Scaling BeyondCorp with AI-Assisted Threat Detection</li>
-                  <li>Gold Prize — PSS Enterprise Security AI Hackathon 2023 (International) · Top Place — GHacks '24 Core (International)</li>
-                  <li>Core Organizer, MIT Imagination in Action Expo with Forbes</li>
-                </ul>
-              </div>
+          <article class="work-item current reveal" role="listitem">
+            <p class="work-date"><time datetime="2025-11">2025.11</time> — present · mountain view</p>
+            <h3>Software Engineer, AI Search Security with DeepMind</h3>
+            <p class="work-org">Google</p>
+            <div class="work-body">
+              <ul role="list">
+                <li>Lead engineer for multimodal RAG poisoning mitigations on Search, covering text &amp; video injection vectors across AI Overviews and AI Mode</li>
+                <li>Shipped high-precision, low-latency classifiers that suppress adversarially self-promotional and biased content in AI Mode, improving result integrity &amp; factuality across billions of queries per month</li>
+                <li>Architected self-improving red-teaming systems that autonomously generate, mutate, and score prompt-injection attacks — surfacing novel attack classes into Gemini post-training and Cyber model training</li>
+                <li>Designing RL / continual-learning environments so RAG poisoning defenses adapt as attack strategies shift, in collaboration with DeepMind</li>
+              </ul>
             </div>
           </article>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2021-03">Mar 2021</time> —<br><time datetime="2022-05">May 2022</time>
-            </div>
-            <div class="timeline-content">
-              <h3>Software Engineer → Staff Software Engineer</h3>
-              <p class="timeline-org">IBM — Security Innovation Team, Cambridge MA</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Won the <strong>Rhonda Childress Award for Inventive Design</strong> for prototyping a Cloud Security offering IBM invested in; also won IBM Blue Hackathon prize and filed first patent</li>
-                  <li>Built security alerting systems, GitHub confidentiality scanning, and NLP models for data anonymization at enterprise scale</li>
-                  <li>Published: <a href="https://developer.ibm.com/articles/distributed-real-time-threat-detection-engine/" target="_blank" rel="noopener noreferrer">Distributed Real-Time Threat Detection Engine</a> — IBM Developer</li>
-                  <li>Promoted to Staff Software Engineer within 11 months</li>
-                </ul>
-              </div>
+          <article class="work-item reveal" role="listitem">
+            <p class="work-date"><time datetime="2022-05">2022.05</time> — <time datetime="2025-11">2025.11</time> · sunnyvale</p>
+            <h3>Software Engineer, Core Security</h3>
+            <p class="work-org">Google</p>
+            <div class="work-body">
+              <ul role="list">
+                <li>Secured access to Gemini model weights — built automated observability and remediation across model surfaces, closing over-provisioned access paths</li>
+                <li>Engineered an end-to-end system streamlining identity management on cloud clusters worldwide, substantially reducing over-provisioning threat vectors</li>
+                <li>Tech lead for 4 interns shipping the AI Access Remediation Engine &amp; Agentic Access Platform — shifting from reactive reviews to automated remediation</li>
+              </ul>
             </div>
           </article>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2020-05">May</time> —<br><time datetime="2020-12">Dec 2020</time>
-            </div>
-            <div class="timeline-content">
-              <h3>Data Engineer &amp; Software Engineer</h3>
-              <p class="timeline-org">UMass Reich Labs × CDC — COVID-19 Forecasting</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Built &amp; deployed forecasting models that predicted COVID-19 cases; data sent directly to The White House &amp; lawmakers across the country</li>
-                  <li>Research published in <a href="https://www.nature.com/articles/s41597-022-01517-w" target="_blank" rel="noopener noreferrer">Nature Scientific Data</a></li>
-                </ul>
-              </div>
+          <article class="work-item reveal" role="listitem">
+            <p class="work-date"><time datetime="2021-03">2021.03</time> — <time datetime="2022-05">2022.05</time> · cambridge</p>
+            <h3>Staff Software Engineer, Security Innovation Team</h3>
+            <p class="work-org">IBM</p>
+            <div class="work-body">
+              <ul role="list">
+                <li>Led technical development of a fault-tolerant security alerting system serving 350k employees</li>
+                <li>Implemented NLP models for data anonymization on IBM Guardium, protecting sensitive data in logs</li>
+              </ul>
             </div>
           </article>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2020-06">Jun</time> —<br><time datetime="2020-08">Aug 2020</time>
-            </div>
-            <div class="timeline-content">
-              <h3>Software Engineering Intern</h3>
-              <p class="timeline-org">IBM — Austin, TX</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Built a distributed threat detection engine for large-scale security monitoring</li>
-                </ul>
-              </div>
+          <article class="work-item reveal" role="listitem">
+            <p class="work-date"><time datetime="2019-06">2019</time> — <time datetime="2020-08">2020</time> · cambridge &amp; new york</p>
+            <h3>Software Engineer Intern ×2</h3>
+            <p class="work-org">IBM</p>
+            <div class="work-body">
+              <ul role="list">
+                <li>Built a real-time distributed threat detection engine processing 6M+ logs/day</li>
+                <li>Built an ETL pipeline covering 170k+ employees for ML-based insider threat detection on the Elastic Stack</li>
+              </ul>
             </div>
           </article>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2019-06">Jun</time> —<br><time datetime="2019-08">Aug 2019</time>
-            </div>
-            <div class="timeline-content">
-              <h3>Software Engineering Intern</h3>
-              <p class="timeline-org">IBM — New York City, NY</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Won the <strong>Rhonda Childress Award for Inventive Design</strong> — IBM's top intern award for inventive engineering</li>
-                  <li>Built NLP pipelines for threat intelligence extraction from unstructured security reports</li>
-                </ul>
-              </div>
-            </div>
-          </article>
+        </div>
+      </div>
+    </section>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2018-12">Dec 2018</time> —<br><time datetime="2019-01">Jan 2019</time>
-            </div>
-            <div class="timeline-content">
-              <h3>Software Engineering Intern</h3>
-              <p class="timeline-org">FREND (A Google Initiative) — Los Angeles, CA</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Worked on Internet Saathi; built dashboards that helped educate 28 million women across India</li>
-                </ul>
-              </div>
-            </div>
-          </article>
+    <!-- ======================================================
+         STACK
+    ======================================================= -->
+    <section id="stack" aria-labelledby="stack-heading">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/env $</span> <span class="cmd">printenv STACK</span></p>
+          <h2 id="stack-heading">Stack</h2>
+        </div>
 
+        <div class="stack reveal">
+          <p class="stack-label">languages</p>
+          <span class="stack-chip">Python</span>
+          <span class="stack-chip">C++</span>
+          <span class="stack-chip">Go</span>
+          <span class="stack-chip">Java</span>
+          <span class="stack-chip">JavaScript</span>
+          <span class="stack-chip">SQL</span>
+        </div>
+        <div class="stack reveal" style="margin-top: 1rem;">
+          <p class="stack-label">tools &amp; frameworks</p>
+          <span class="stack-chip">PyTorch</span>
+          <span class="stack-chip">JAX</span>
+          <span class="stack-chip">TensorFlow</span>
+          <span class="stack-chip">Vertex AI Vector Search</span>
+          <span class="stack-chip">Google ADK</span>
+          <span class="stack-chip">Apache Beam</span>
+          <span class="stack-chip">Flink</span>
+          <span class="stack-chip">Kafka</span>
+          <span class="stack-chip">Elastic Stack</span>
+          <span class="stack-chip">BigQuery</span>
+          <span class="stack-chip">Spanner</span>
+          <span class="stack-chip">gRPC</span>
+          <span class="stack-chip">Bazel</span>
         </div>
       </div>
     </section>
@@ -674,94 +801,91 @@
     ======================================================= -->
     <section id="projects" aria-labelledby="projects-heading">
       <div class="container">
-        <p class="section-label">Selected work</p>
-        <h2 id="projects-heading">Projects</h2>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/projects $</span> <span class="cmd">ls -la --sort=impact</span></p>
+          <h2 id="projects-heading">Projects</h2>
+        </div>
 
-        <div class="projects-grid">
+        <div class="proj-grid">
 
-          <article class="project-card">
-            <div class="project-header">
+          <article class="proj-card reveal">
+            <div class="proj-head">
+              <h3>GroundTruth AI</h3>
+              <span class="proj-badge">gemini hackathon winner</span>
+            </div>
+            <p>Agentic fact-checking for YouTube — a swarm of agents validates news claims and balances perspective in real time. Winner, Google Gemini Hackathon (Jan 2025).</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">gemini</span>
+              <span class="tag" role="listitem">agents</span>
+              <span class="tag" role="listitem">fact-checking</span>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-head">
               <h3>NeuroLearn</h3>
-              <span class="project-badge">Winner</span>
+              <span class="proj-badge">ted ai winner</span>
             </div>
-            <p>AI-powered adaptive learning that personalizes curriculum paths in real time. Features role model instruction and live performance feedback loops.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">ML</span>
-              <span class="tag" role="listitem">EdTech</span>
-              <span class="tag" role="listitem">React</span>
+            <p>Led a team of 5 building a personalized education platform that turns EEG signals into engagement-based knowledge graphs, paired with AI voice generation. Winner, TED AI Multi-Modal Hackathon (Oct 2023).</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">eeg</span>
+              <span class="tag" role="listitem">ml</span>
+              <span class="tag" role="listitem">edtech</span>
             </div>
-            <a href="https://devpost.com/software/neurolearn-son69a" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
+            <a href="https://devpost.com/software/neurolearn-son69a" class="proj-link" target="_blank" rel="noopener noreferrer">devpost</a>
           </article>
 
-          <article class="project-card">
-            <div class="project-header">
+          <article class="proj-card reveal">
+            <div class="proj-head">
               <h3>MarvinGPT</h3>
-              <span class="project-badge">OpenAI Finalist</span>
+              <span class="proj-badge">openai finalist</span>
             </div>
-            <p>Gives ChatGPT emotional intelligence. Plugin that analyzes user emotions in real time and adapts tone, empathy, and response style accordingly.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">LLM</span>
-              <span class="tag" role="listitem">ChatGPT Plugin</span>
+            <p>Led design and technical development with a team of 3 on a ChatGPT plugin that reads facial features and tone to give the model contextual understanding of a user's emotional state. Finalist, OpenAI Hackathon (May 2023).</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">llm</span>
+              <span class="tag" role="listitem">multimodal</span>
+              <span class="tag" role="listitem">chatgpt-plugin</span>
             </div>
-            <a href="https://devpost.com/software/marvingpt" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
+            <a href="https://devpost.com/software/marvingpt" class="proj-link" target="_blank" rel="noopener noreferrer">devpost</a>
           </article>
 
-          <article class="project-card">
-            <div class="project-header">
+          <article class="proj-card reveal">
+            <div class="proj-head">
+              <h3>IBM BroadBeach</h3>
+              <span class="proj-badge">$1M funded</span>
+            </div>
+            <p>Engineered and led design for a cloud security management tool automating security posture analysis and remediation — received over $1M in funding at IBM and won the Rhonda Childress Award.</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">cloud-security</span>
+              <span class="tag" role="listitem">automation</span>
+            </div>
+          </article>
+
+          <article class="proj-card reveal">
+            <div class="proj-head">
               <h3>SixthSense</h3>
-              <span class="project-badge">Meta Featured</span>
+              <span class="proj-badge">meta featured</span>
             </div>
-            <p>Interact with authors as if they're beside you. Uses neurofeedback signals to adapt reading and enhance physical-digital knowledge transfer. Meta Llama 3 Hackathon finalist, featured in Meta's blog.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">BCI</span>
-              <span class="tag" role="listitem">Llama 3</span>
-              <span class="tag" role="listitem">NLP</span>
+            <p>Interact with authors as if they're beside you — neurofeedback signals adapt your reading in real time. Meta Llama 3 Hackathon finalist, featured on Meta's blog.</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">bci</span>
+              <span class="tag" role="listitem">llama3</span>
+              <span class="tag" role="listitem">nlp</span>
             </div>
-            <a href="https://devpost.com/software/sixthsense-enhance-physical-knowledge-w-neurofeedback" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
+            <a href="https://devpost.com/software/sixthsense-enhance-physical-knowledge-w-neurofeedback" class="proj-link" target="_blank" rel="noopener noreferrer">devpost</a>
           </article>
 
-          <article class="project-card">
-            <div class="project-header">
-              <h3>DemiCheck</h3>
-            </div>
-            <p>ML algorithm that detects skin disease symptoms through image processing. CNN-based classification trained on dermatology datasets to surface early-stage warning signals.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">CNN</span>
-              <span class="tag" role="listitem">Computer Vision</span>
-            </div>
-            <a href="https://devpost.com/software/demicheck" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-header">
-              <h3>Newstopia</h3>
-              <span class="project-badge">ULaunch 2019</span>
-            </div>
-            <p>Sentiment analysis-based news curation that filters articles by detected mood — surfacing constructive journalism and filtering negativity. Won ULaunch 2019.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">NLP</span>
-              <span class="tag" role="listitem">Sentiment Analysis</span>
-            </div>
-            <a href="https://devpost.com/ayushkhd" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
-          </article>
-
-          <article class="project-card">
-            <div class="project-header">
+          <article class="proj-card reveal">
+            <div class="proj-head">
               <h3>OneFeed</h3>
             </div>
-            <p>AI-curated timeline unifying X, Instagram, and YouTube into a single ranked feed — surfacing what matters, filtering noise across your social graph.</p>
-            <div class="project-tags" role="list">
-              <span class="tag" role="listitem">Python</span>
-              <span class="tag" role="listitem">ML</span>
-              <span class="tag" role="listitem">React</span>
-              <span class="tag" role="listitem">APIs</span>
+            <p>AI-curated timeline unifying X, Instagram, and YouTube into a single ranked feed — surfacing what matters across your social graph.</p>
+            <div class="proj-tags" role="list">
+              <span class="tag" role="listitem">ml</span>
+              <span class="tag" role="listitem">react</span>
+              <span class="tag" role="listitem">apis</span>
             </div>
-            <a href="https://devpost.com/software/onefeed-jzoden" class="project-link" target="_blank" rel="noopener noreferrer">DevPost ↗</a>
+            <a href="https://devpost.com/software/onefeed-jzoden" class="proj-link" target="_blank" rel="noopener noreferrer">devpost</a>
           </article>
 
         </div>
@@ -773,105 +897,53 @@
     ======================================================= -->
     <section id="recognition" aria-labelledby="recognition-heading">
       <div class="container">
-        <p class="section-label">Awards &amp; Honors</p>
-        <h2 id="recognition-heading">Recognition</h2>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/awards $</span> <span class="cmd">ls | head -7</span></p>
+          <h2 id="recognition-heading">Recognition</h2>
+        </div>
 
-        <div class="awards-list" role="list">
+        <div class="award-list reveal" role="list">
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2024">2024</time></div>
-            <div>
-              <p class="award-name">GHacks '24 — Top Place in Core</p>
-              <p class="award-org">Google Internal International Hackathon</p>
-            </div>
+            <span class="award-year"><time datetime="2025">2025</time></span>
+            <span class="award-name">Core Tech Impact Award</span>
+            <span class="award-org">Google</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2024">2024</time></div>
-            <div>
-              <p class="award-name">Meta Llama 3 Hackathon SF — Finalist</p>
-              <p class="award-org">Meta · Featured in Meta's official blog (SixthSense)</p>
-            </div>
+            <span class="award-year"><time datetime="2025">2025</time></span>
+            <span class="award-name">Google Gemini Hackathon — Winner</span>
+            <span class="award-org">GroundTruth AI</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2023">2023</time></div>
-            <div>
-              <p class="award-name">PSS Enterprise Security AI Hackathon — Gold Prize</p>
-              <p class="award-org">Google International Hackathon</p>
-            </div>
+            <span class="award-year"><time datetime="2024">2024</time></span>
+            <span class="award-name">GHacks '24 — Winner</span>
+            <span class="award-org">Led team of 4 · neurofeedback AI tutors, with GDM</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2023">2023</time></div>
-            <div>
-              <p class="award-name">TED AI Hackathon SF — 1st Place</p>
-              <p class="award-org">TED · San Francisco</p>
-            </div>
+            <span class="award-year"><time datetime="2023">2023</time></span>
+            <span class="award-name">Google Security &amp; AI Hackathon — Gold Prize</span>
+            <span class="award-org">Led team of 5 · agentic ACL generation engine</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2023">2023</time></div>
-            <div>
-              <p class="award-name">OpenAI Hackathon — Finalist</p>
-              <p class="award-org">OpenAI · MarvinGPT</p>
-            </div>
+            <span class="award-year"><time datetime="2023">2023</time></span>
+            <span class="award-name">TED AI Multi-Modal Hackathon — Winner</span>
+            <span class="award-org">NeuroLearn · San Francisco</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2021">2021</time></div>
-            <div>
-              <p class="award-name">ULaunch Winner — Spring &amp; Fall 2020</p>
-              <p class="award-org">Berthiaume Center for Entrepreneurship, UMass Amherst</p>
-            </div>
+            <span class="award-year"><time datetime="2020">2020</time></span>
+            <span class="award-name">International ACM Student Excellence Award</span>
+            <span class="award-org">As Chair, UMass ACM</span>
           </article>
 
           <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2020">2020</time></div>
-            <div>
-              <p class="award-name">International ACM Student Excellence Award</p>
-              <p class="award-org">Association for Computing Machinery — ranked top ACM chapter internationally</p>
-            </div>
-          </article>
-
-          <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2020">2020</time></div>
-            <div>
-              <p class="award-name">Outstanding Leadership Award</p>
-              <p class="award-org">University of Massachusetts Amherst · 2019 &amp; 2020</p>
-            </div>
-          </article>
-
-          <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2020">2020</time></div>
-            <div>
-              <p class="award-name">IBM Hackathon Award — Climate Change</p>
-              <p class="award-org">IBM</p>
-            </div>
-          </article>
-
-          <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2019">2019</time></div>
-            <div>
-              <p class="award-name">Rhonda Childress Award for Inventive Design</p>
-              <p class="award-org">IBM · Prototyped a Cloud Security offering IBM invested in</p>
-            </div>
-          </article>
-
-          <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2019">2019</time></div>
-            <div>
-              <p class="award-name">Dean's International Award for Excellence in Computer Science</p>
-              <p class="award-org">Manning CICS, UMass Amherst</p>
-            </div>
-          </article>
-
-          <article class="award-item" role="listitem">
-            <div class="award-year"><time datetime="2019">2019</time></div>
-            <div>
-              <p class="award-name">Chancellor's Award — $60K Merit Scholarship</p>
-              <p class="award-org">University of Massachusetts Amherst</p>
-            </div>
+            <span class="award-year"><time datetime="2019">2019</time></span>
+            <span class="award-name">Rhonda Childress Award for Inventive Design</span>
+            <span class="award-org">IBM · BroadBeach cloud security</span>
           </article>
 
         </div>
@@ -879,162 +951,106 @@
     </section>
 
     <!-- ======================================================
-         WRITING & TALKS
+         TALKS
     ======================================================= -->
-    <section id="writing" aria-labelledby="writing-heading">
+    <section id="talks" aria-labelledby="talks-heading">
       <div class="container">
-        <p class="section-label">Speaking</p>
-        <h2 id="writing-heading">Talks</h2>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/talks $</span> <span class="cmd">mpv --list featured/*</span></p>
+          <h2 id="talks-heading">Talks</h2>
+        </div>
 
-        <!-- Two featured YouTube cards -->
         <div class="talks-featured" role="list">
 
-          <a href="https://www.youtube.com/watch?v=dHMeRrC9DaM" class="talk-card" target="_blank" rel="noopener noreferrer" aria-label="Watch: NFTs are more than just Art — TEDxBostonStudio" role="listitem">
+          <a href="https://www.youtube.com/watch?v=qCObpms6Avw&t=272s" class="talk-card reveal" target="_blank" rel="noopener noreferrer" aria-label="Watch: Future of Agentic Security at Google — Stanford AI Summit" role="listitem">
             <div class="talk-thumb">
-              <img
-                src="https://img.youtube.com/vi/dHMeRrC9DaM/maxresdefault.jpg"
-                alt="TEDxBostonStudio — NFTs are more than just Art"
-                width="360" height="202" loading="lazy"
-              >
-              <div class="play-overlay" aria-hidden="true">
-                <div class="play-circle">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#0D0D0D"><polygon points="5,3 19,12 5,21"/></svg>
-                </div>
-              </div>
+              <img src="https://img.youtube.com/vi/qCObpms6Avw/maxresdefault.jpg" alt="Stanford AI Summit — Future of Agentic Security at Google" width="360" height="202" loading="lazy">
+              <span class="play-tag" aria-hidden="true">▶ play</span>
             </div>
             <div class="talk-body">
-              <span class="talk-event">TEDxBostonStudio</span>
-              <p class="talk-title">NFTs are more than just Art</p>
-              <p class="talk-meta"><time datetime="2022-06">Jun 2022</time> · 9 min</p>
-              <span class="talk-cta">
-                Watch on YouTube
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
+              <span class="talk-event">Stanford AI Summit</span>
+              <p class="talk-title">Future of Agentic Security at Google</p>
+              <p class="talk-meta"><time datetime="2025-10">2025.10</time> · w/ Heather Adkins · Palo Alto</p>
             </div>
           </a>
 
-          <a href="https://www.youtube.com/watch?v=qCObpms6Avw&t=272s" class="talk-card" target="_blank" rel="noopener noreferrer" aria-label="Watch: MIT Bitcoin Expo 2022 — Bitcoin R&D Panel" role="listitem">
+          <a href="https://www.youtube.com/watch?v=dHMeRrC9DaM" class="talk-card reveal" target="_blank" rel="noopener noreferrer" aria-label="Watch: NFTs are more than Art — TEDx Boston" role="listitem">
             <div class="talk-thumb">
-              <img
-                src="https://img.youtube.com/vi/qCObpms6Avw/maxresdefault.jpg"
-                alt="MIT Bitcoin Expo 2022 — Bitcoin R&D Panel"
-                width="360" height="202" loading="lazy"
-              >
-              <div class="play-overlay" aria-hidden="true">
-                <div class="play-circle">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="#0D0D0D"><polygon points="5,3 19,12 5,21"/></svg>
-                </div>
-              </div>
+              <img src="https://img.youtube.com/vi/dHMeRrC9DaM/maxresdefault.jpg" alt="TEDx Boston — NFTs are more than Art" width="360" height="202" loading="lazy">
+              <span class="play-tag" aria-hidden="true">▶ play</span>
             </div>
             <div class="talk-body">
-              <span class="talk-event">MIT Bitcoin Expo 2022</span>
-              <p class="talk-title">Bitcoin R&amp;D Panel — Moderator</p>
-              <p class="talk-meta"><time datetime="2022-05">May 2022</time> · w/ Jeremy Rubin, Gloria Zhao, Andrew Poelstra</p>
-              <span class="talk-cta">
-                Watch on YouTube
-                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </span>
+              <span class="talk-event">TEDx Boston</span>
+              <p class="talk-title">NFTs are more than Art</p>
+              <p class="talk-meta"><time datetime="2022-05">2022.05</time> · 9 min · Boston</p>
             </div>
           </a>
 
         </div>
 
-        <!-- Other talks -->
-        <div class="writing-list" role="list">
+        <div class="talk-list" role="list">
 
-          <article class="writing-item" role="listitem">
-            <span class="writing-type">Talk</span>
-            <div class="writing-content">
-              <h3>AI Multimodal Revolution</h3>
-              <p class="writing-meta">IIA AI Summit @ MIT · <time datetime="2024">2024</time></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">talk</span>
+            <div>
+              <h3>Embodied Intelligence — Physical AGI</h3>
+              <p class="meta">MIT × Google AI Summit · Mountain View · <time datetime="2025-09">Sept 2025</time></p>
             </div>
           </article>
 
-          <article class="writing-item" role="listitem">
-            <span class="writing-type">Panel</span>
-            <div class="writing-content">
-              <h3>The Future of SOAR — Panel &amp; Fireside Chat</h3>
-              <p class="writing-meta">Security Orchestration Automation Response Summit · <time datetime="2024">2024</time></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">talk</span>
+            <div>
+              <h3>Future of Security Orchestration Automation Response</h3>
+              <p class="meta">A16Z Tech Week · San Francisco · <time datetime="2024-10">Oct 2024</time></p>
             </div>
           </article>
 
-          <article class="writing-item" role="listitem">
-            <span class="writing-type">Talk</span>
-            <div class="writing-content">
-              <h3>Governance — Privacy and Security</h3>
-              <p class="writing-meta">Web3 Summit @ MIT · <time datetime="2022">2022</time></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">panel</span>
+            <div>
+              <h3>Future of AI Hardware, with the CTO of Groq</h3>
+              <p class="meta">MIT Imagination in Action · Cambridge · <time datetime="2024-04">April 2024</time></p>
             </div>
           </article>
 
-          <article class="writing-item" role="listitem">
-            <span class="writing-type">Speaker</span>
-            <div class="writing-content">
-              <h3>Commencement Speaker</h3>
-              <p class="writing-meta">UMass College of Information &amp; Computer Sciences · <time datetime="2021">2021</time></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">talk</span>
+            <div>
+              <h3>Multimodal AI</h3>
+              <p class="meta">MIT Imagination in Action · Cambridge · <time datetime="2024-04">April 2024</time></p>
             </div>
           </article>
 
-          <article class="writing-item" role="listitem">
-            <span class="writing-type">Judge</span>
-            <div class="writing-content">
-              <h3>HackMIT · MIT Bitcoin Expo · Google AI Red Team Hackathon · AGIHouse · NewNative SF</h3>
-              <p class="writing-meta">Judge &amp; Mentor · <time datetime="2021">2021</time> — <time datetime="2024">2024</time></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">talk</span>
+            <div>
+              <h3>NeuroLearn and the Future of AI-based Education</h3>
+              <p class="meta">TED AI Startup Stage · San Francisco · <time datetime="2023-10">Oct 2023</time></p>
             </div>
           </article>
 
-        </div>
-
-        <!-- Publications sub-section -->
-        <p class="section-label" style="margin-top: 3rem;">Research &amp; Writing</p>
-        <h2 style="margin-bottom: 0;">Publications</h2>
-
-        <div class="pubs-list" role="list">
-
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">PNAS</span>
-            <div class="pub-content">
-              <h3>Research paper — Proceedings of the National Academy of Sciences</h3>
-              <p class="pub-meta">UMass Amherst · <time datetime="2022">2022</time> · <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2113561119" class="pub-link" target="_blank" rel="noopener noreferrer">pnas.org ↗</a></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">panel</span>
+            <div>
+              <h3>Security and Privacy Panel</h3>
+              <p class="meta">Imagination in Action @ MIT Media Lab · <time datetime="2022-05">May 2022</time></p>
             </div>
           </article>
 
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">Nature</span>
-            <div class="pub-content">
-              <h3>COVID-19 Forecasting Dataset — Nature Scientific Data</h3>
-              <p class="pub-meta">UMass Reich Labs × CDC · <time datetime="2022">2022</time> · <a href="https://www.nature.com/articles/s41597-022-01517-w" class="pub-link" target="_blank" rel="noopener noreferrer">nature.com ↗</a></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">panel</span>
+            <div>
+              <h3>Bitcoin Research and Development Panel</h3>
+              <p class="meta">MIT Bitcoin Expo @ CSAIL · <time datetime="2022-02">Feb 2022</time></p>
             </div>
           </article>
 
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">Blog</span>
-            <div class="pub-content">
-              <h3>Scaling BeyondCorp with AI-Assisted Threat Detection</h3>
-              <p class="pub-meta">Google Security Blog · <time datetime="2023">2023</time> · <a href="https://security.googleblog.com/2023/10/scaling-beyondcorp-with-ai-assisted.html" class="pub-link" target="_blank" rel="noopener noreferrer">security.googleblog.com ↗</a></p>
-            </div>
-          </article>
-
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">Blog</span>
-            <div class="pub-content">
-              <h3>Distributed Real-Time Threat Detection Engine</h3>
-              <p class="pub-meta">IBM Developer · <time datetime="2021">2021</time> · <a href="https://developer.ibm.com/articles/distributed-real-time-threat-detection-engine/" class="pub-link" target="_blank" rel="noopener noreferrer">developer.ibm.com ↗</a></p>
-            </div>
-          </article>
-
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">Patent</span>
-            <div class="pub-content">
-              <h3>Method for Digital Asset Transactions — P202200740US01</h3>
-              <p class="pub-meta">USPTO · Pending · <a href="https://patents.google.com/patent/US20240104653A1/en" class="pub-link" target="_blank" rel="noopener noreferrer">Google Patents ↗</a></p>
-            </div>
-          </article>
-
-          <article class="pub-item" role="listitem">
-            <span class="pub-type">Scholar</span>
-            <div class="pub-content">
-              <h3>474 citations across all publications</h3>
-              <p class="pub-meta"><a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=U0MQyKcAAAAJ" class="pub-link" target="_blank" rel="noopener noreferrer">Google Scholar profile ↗</a></p>
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">judge</span>
+            <div>
+              <h3>GHacks '25 &amp; '26 · Technical Mentor, AI Security — Google for Startups</h3>
+              <p class="meta">Judge &amp; mentor · <time datetime="2025">2025</time>—<time datetime="2026">2026</time></p>
             </div>
           </article>
 
@@ -1043,51 +1059,107 @@
     </section>
 
     <!-- ======================================================
-         BACKGROUND
+         PUBLICATIONS
+    ======================================================= -->
+    <section id="publications" aria-labelledby="pubs-heading">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/research $</span> <span class="cmd">grep -r "published" .</span></p>
+          <h2 id="pubs-heading">Publications</h2>
+        </div>
+
+        <div class="pub-list" role="list">
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">pnas</span>
+            <div>
+              <h3>Evaluation of individual and ensemble probabilistic forecasts of COVID-19 mortality in the United States</h3>
+              <p class="pub-meta">Cramer, Huang, Wang, Khandelwal · Proceedings of the National Academy of Sciences · <time datetime="2022">2022</time> · <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2113561119" target="_blank" rel="noopener noreferrer">pnas.org</a></p>
+            </div>
+          </article>
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">nature</span>
+            <div>
+              <h3>The United States COVID-19 Forecast Hub Dataset</h3>
+              <p class="pub-meta">Cramer, Huang, Wang, Khandelwal · Nature Scientific Data · <time datetime="2022">2022</time> · <a href="https://www.nature.com/articles/s41597-022-01517-w" target="_blank" rel="noopener noreferrer">nature.com</a></p>
+            </div>
+          </article>
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">blog</span>
+            <div>
+              <h3>Scaling BeyondCorp with AI-Assisted Access Control Policies</h3>
+              <p class="pub-meta">Google Security Blog · <time datetime="2023-10">Oct 2023</time> · <a href="https://security.googleblog.com/2023/10/scaling-beyondcorp-with-ai-assisted.html" target="_blank" rel="noopener noreferrer">security.googleblog.com</a></p>
+            </div>
+          </article>
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">blog</span>
+            <div>
+              <h3>Developing a Distributed Threat Detection Engine</h3>
+              <p class="pub-meta">IBM Developer Blog · <time datetime="2020-09">Sept 2020</time> · <a href="https://developer.ibm.com/articles/distributed-real-time-threat-detection-engine/" target="_blank" rel="noopener noreferrer">developer.ibm.com</a></p>
+            </div>
+          </article>
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">patent</span>
+            <div>
+              <h3>System and Method for Value-Based Software Licensing and Copyright Creation using Distributed Ledger Enabled Promotion for Commerce Transactions</h3>
+              <p class="pub-meta">Patent № P202200740US01 · <a href="https://patents.google.com/patent/US20240104653A1/en" target="_blank" rel="noopener noreferrer">google patents</a></p>
+            </div>
+          </article>
+
+          <article class="pub-item reveal" role="listitem">
+            <span class="pub-type">scholar</span>
+            <div>
+              <h3>750 citations across all publications</h3>
+              <p class="pub-meta"><a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=U0MQyKcAAAAJ" target="_blank" rel="noopener noreferrer">google scholar profile</a></p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================
+         EDUCATION + LEADERSHIP
     ======================================================= -->
     <section id="background" aria-labelledby="background-heading">
       <div class="container">
-        <p class="section-label">Education</p>
-        <h2 id="background-heading">Background</h2>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/background $</span> <span class="cmd">cat education.txt leadership.txt</span></p>
+          <h2 id="background-heading">Background</h2>
+        </div>
 
-        <div class="timeline" role="list">
+        <div class="panel reveal">
+          <h3>B.S. Computer Science · graduated <time datetime="2021-01">Jan 2021</time></h3>
+          <p class="panel-org">University of Massachusetts Amherst</p>
+          <ul role="list">
+            <li>Chancellor's Award — highest merit scholarship · Dean's International Award '19 for Excellence in CS</li>
+            <li>Outstanding Leadership Award '19 &amp; '20 · International ACM Student Excellence Award</li>
+            <li>Teaching Assistant — CS326 Web Dev (Spring 2020) &amp; CS397A Predictive Analytics with Python (Fall 2020)</li>
+            <li>Research — software &amp; data engineering for UMass Reich Labs, COVID-19 Forecast Hub with the CDC</li>
+            <li>Industry Deputy — MIT 6.172 Performance Engineering of Software Systems (Fall 2022), invited to teach Fall 2023</li>
+          </ul>
+        </div>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2017">2017</time> —<br><time datetime="2021">Jan 2021</time>
-            </div>
-            <div class="timeline-content">
-              <h3>B.S. Computer Science</h3>
-              <p class="timeline-org">University of Massachusetts Amherst</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>Chancellor's Award ($60K) · Dean's International Award for Excellence in CS · Dean's List ×4</li>
-                  <li>Chair, UMass ACM — grew membership 770% to 560 members; won International ACM Student Excellence Award</li>
-                  <li>Commencement Speaker, CICS · UMass Innovation Challenge Semi-Finalist ($35K funding)</li>
-                  <li>Undergrad TA — CS397 Predictive Analytics &amp; CS326 Web Dev · Peer Mentor ×2 years</li>
-                  <li>Research with Prof. Tauhidur Rahman (Health Sensing &amp; Ubiquitous Computing)</li>
-                  <li>Founded driver safety startup using CV fatigue monitoring; ULaunch winner, VC interest secured</li>
-                </ul>
-              </div>
-            </div>
-          </article>
+        <div class="panel reveal">
+          <h3>Core Organizer · <time datetime="2022-06">Jun 2022</time> — present</h3>
+          <p class="panel-org">MIT Imagination in Action, with Forbes</p>
+          <ul role="list">
+            <li>Secured strategic partnerships with top AI and Web3 firms and curated technical panels</li>
+            <li>Events drawing 4000+ in-person attendees and 100K+ viewers on Forbes &amp; YouTube</li>
+          </ul>
+        </div>
 
-          <article class="timeline-item" role="listitem">
-            <div class="timeline-date">
-              <time datetime="2009">2009</time> —<br><time datetime="2017">2017</time>
-            </div>
-            <div class="timeline-content">
-              <h3>High School Diploma</h3>
-              <p class="timeline-org">The Shri Ram School — New Delhi, India</p>
-              <div class="timeline-body">
-                <ul role="list">
-                  <li>International English Olympiad — Gold Medal</li>
-                  <li>Robotryst — state-level robotics competition winner</li>
-                </ul>
-              </div>
-            </div>
-          </article>
-
+        <div class="panel reveal">
+          <h3>Chair, UMass ACM · <time datetime="2019-01">Jan 2019</time> — <time datetime="2021-01">Jan 2021</time></h3>
+          <p class="panel-org">Western Massachusetts' largest student-run tech organization</p>
+          <ul role="list">
+            <li>Led the executive board of a 560+ member organization; drove 770% membership growth over two years</li>
+            <li>Sponsorship Committee, MIT Bitcoin Expo — helped raise $200K+ from firms including Binance and Coinbase</li>
+          </ul>
         </div>
       </div>
     </section>
@@ -1097,36 +1169,37 @@
     ======================================================= -->
     <section id="contact" aria-labelledby="contact-heading">
       <div class="container">
-        <p class="section-label">Get in touch</p>
-        <h2 id="contact-heading">Contact</h2>
-        <p style="color: var(--text-secondary); font-size: var(--sm); margin-bottom: 1.75rem; max-width: 380px; line-height: 1.6;">
-          Open to conversations about AI security, research, and speaking.
-        </p>
+        <div class="sec-head reveal">
+          <p class="sec-prompt"><span class="prompt-sym">~/contact $</span> <span class="cmd">cat channels.conf</span></p>
+          <h2 id="contact-heading">Contact</h2>
+        </div>
 
-        <div class="contact-grid" role="list">
-          <a href="#" class="contact-link" id="email-link" aria-label="Send email" role="listitem">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-            Email
+        <p class="contact-intro reveal">Open to conversations about AI security, research, and speaking.</p>
+
+        <div class="contact-list reveal" role="list">
+          <a href="#" class="contact-row" id="email-link" aria-label="Send email" role="listitem">
+            <span class="contact-key">email</span>
+            <span class="contact-val" id="email-val">loading…</span>
           </a>
-          <a href="https://linkedin.com/in/ayushkhd" class="contact-link" aria-label="LinkedIn" role="listitem" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-            LinkedIn
+          <a href="https://linkedin.com/in/ayushkhd" class="contact-row" role="listitem" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">linkedin</span>
+            <span class="contact-val">linkedin.com/in/ayushkhd</span>
           </a>
-          <a href="https://github.com/ayushkhd" class="contact-link" aria-label="GitHub" role="listitem" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-            GitHub
+          <a href="https://github.com/ayushkhd" class="contact-row" role="listitem" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">github</span>
+            <span class="contact-val">github.com/ayushkhd</span>
           </a>
-          <a href="https://x.com/ayushkhd" class="contact-link" aria-label="X / Twitter" role="listitem" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            X / Twitter
+          <a href="https://x.com/ayushkhd" class="contact-row" role="listitem" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">x/twitter</span>
+            <span class="contact-val">x.com/ayushkhd</span>
           </a>
-          <a href="https://devpost.com/ayushkhd" class="contact-link" aria-label="DevPost" role="listitem" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.002 1.61 0 12.004 6.002 22.39h11.996L24 12.004 17.998 1.61zm1.593 4.084h3.947c3.605 0 6.276 1.695 6.276 6.31 0 4.436-3.21 6.302-6.456 6.302H7.595zm2.517 2.449v7.714h1.241c2.646 0 3.862-1.55 3.862-3.861.009-2.569-1.096-3.853-3.767-3.853z"/></svg>
-            DevPost
+          <a href="https://devpost.com/ayushkhd" class="contact-row" role="listitem" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">devpost</span>
+            <span class="contact-val">devpost.com/ayushkhd</span>
           </a>
-          <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=U0MQyKcAAAAJ" class="contact-link" aria-label="Google Scholar" role="listitem" target="_blank" rel="noopener noreferrer">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"/></svg>
-            Scholar
+          <a href="https://scholar.google.com/citations?view_op=list_works&hl=en&user=U0MQyKcAAAAJ" class="contact-row" role="listitem" target="_blank" rel="noopener noreferrer">
+            <span class="contact-key">scholar</span>
+            <span class="contact-val">scholar.google.com/ayushkhd</span>
           </a>
         </div>
       </div>
@@ -1136,44 +1209,122 @@
 
   <footer>
     <div class="footer-inner">
-      <span>© <span id="year"></span> Ayush Khandelwal</span>
-      <a href="https://ayushkhd.com" style="color:inherit;text-decoration:none;">ayushkhd.com</a>
+      <span>© <span id="year"></span> ayush khandelwal</span>
+      <span class="exit">process exited with code 0</span>
     </div>
   </footer>
 
   <script defer>
     document.getElementById('year').textContent = new Date().getFullYear();
 
-    // Email
+    // Email (obfuscated)
     (function() {
       var el = document.getElementById('email-link');
-      if (el) {
-        var a = 'ayush' + '\u0040' + 'ayushkhd.com';
+      var val = document.getElementById('email-val');
+      if (el && val) {
+        var a = 'ayushkhd' + '@' + 'gmail.com';
         el.href = 'mailto:' + a;
         el.setAttribute('aria-label', 'Email ' + a);
+        val.textContent = a;
       }
     })();
 
-    // Theme
+    // Phosphor theme: green <-> amber
     (function() {
       var root = document.documentElement;
-      var btn = document.getElementById('theme-toggle');
-      var icon = document.getElementById('theme-icon');
-      var KEY = 'ak-theme';
+      var btn = document.getElementById('phos-toggle');
+      var KEY = 'ak-phos';
       function set(t) {
-        root.setAttribute('data-theme', t);
-        icon.textContent = t === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-phos', t);
+        btn.textContent = t === 'green' ? 'amber' : 'green';
         try { localStorage.setItem(KEY, t); } catch(e) {}
       }
       var saved; try { saved = localStorage.getItem(KEY); } catch(e) {}
-      set(saved || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+      if (saved === 'green' || saved === 'amber') set(saved);
       btn.addEventListener('click', function() {
-        set(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+        set(root.getAttribute('data-phos') === 'green' ? 'amber' : 'green');
       });
-      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e) {
-        try { if (localStorage.getItem(KEY)) return; } catch(ex) {}
-        set(e.matches ? 'dark' : 'light');
+    })();
+
+    // Boot-sequence typewriter (progressive enhancement)
+    (function() {
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      var body = document.getElementById('term-body');
+      if (!body) return;
+      var lines = Array.prototype.slice.call(body.querySelectorAll('.term-line'));
+      var caretLine = lines.pop(); // final "$ ▊" line stays as-is
+      var snapshots = lines.map(function(l) {
+        var spans = Array.prototype.slice.call(l.children).map(function(s) {
+          return { el: s, text: s.textContent, nodes: Array.prototype.slice.call(s.childNodes), isCmd: s.classList.contains('cmd') };
+        });
+        return { line: l, spans: spans };
       });
+      snapshots.forEach(function(s) { s.line.style.visibility = 'hidden'; });
+      caretLine.style.visibility = 'hidden';
+
+      var caret = document.createElement('span');
+      caret.className = 'term-caret';
+      caret.setAttribute('aria-hidden', 'true');
+
+      function typeSpan(sp, done) {
+        var full = sp.text, i = 0;
+        sp.el.textContent = '';
+        sp.el.appendChild(caret);
+        (function tick() {
+          if (i <= full.length) {
+            sp.el.textContent = full.slice(0, i);
+            sp.el.appendChild(caret);
+            i++;
+            setTimeout(tick, sp.isCmd ? 34 : 6);
+          } else {
+            if (caret.parentNode === sp.el) sp.el.removeChild(caret);
+            // Restore the original child nodes so nested markup survives
+            sp.el.textContent = '';
+            sp.nodes.forEach(function(n) { sp.el.appendChild(n); });
+            done();
+          }
+        })();
+      }
+
+      function playLine(idx) {
+        if (idx >= snapshots.length) {
+          caretLine.style.visibility = '';
+          return;
+        }
+        var s = snapshots[idx];
+        s.line.style.visibility = '';
+        var typables = s.spans.filter(function(sp) { return sp.isCmd || sp.el.classList.contains('out'); });
+        typables.forEach(function(sp) { sp.el.textContent = ''; });
+        var k = 0;
+        (function next() {
+          if (k < typables.length) {
+            typeSpan(typables[k++], next);
+          } else {
+            setTimeout(function() { playLine(idx + 1); }, 160);
+          }
+        })();
+      }
+      setTimeout(function() { playLine(0); }, 350);
+    })();
+
+    // Scroll reveal
+    (function() {
+      var all = document.querySelectorAll('.reveal');
+      function showAll() { all.forEach(function(el) { el.classList.add('in'); }); }
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+        showAll();
+        return;
+      }
+      var io = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+      all.forEach(function(el) { io.observe(el); });
+      // Safety net: never leave content hidden if the observer stalls
+      setTimeout(function() {
+        document.querySelectorAll('.reveal:not(.in)').forEach(function(el) { el.classList.add('in'); });
+      }, 4000);
     })();
   </script>
 </body>

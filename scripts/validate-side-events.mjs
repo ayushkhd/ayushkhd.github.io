@@ -27,13 +27,13 @@ for (const reference of html.matchAll(/(?:src|href)="(\.\/[^"?#]+)[^\"]*"/g)) {
 
 const ogImage = metaContent("property", "og:image");
 const twitterImage = metaContent("name", "twitter:image");
-assert(ogImage?.endsWith("/og-image.png"), "Open Graph image must use the PNG thumbnail");
+assert(ogImage?.endsWith("/og-image-2026-08-04.png"), "Open Graph image must use the current PNG thumbnail");
 assert(twitterImage === ogImage, "Open Graph and Twitter thumbnails must match");
 assert(metaContent("property", "og:image:type") === "image/png", "Incorrect OG image MIME type");
 assert(metaContent("property", "og:image:alt"), "Missing OG image alt text");
 assert(metaContent("name", "twitter:image:alt"), "Missing Twitter image alt text");
 
-const png = readFileSync(resolve(pageDir, "og-image.png"));
+const png = readFileSync(resolve(pageDir, "og-image-2026-08-04.png"));
 assert(png.subarray(1, 4).toString("ascii") === "PNG", "Invalid PNG signature");
 const pngWidth = png.readUInt32BE(16);
 const pngHeight = png.readUInt32BE(20);

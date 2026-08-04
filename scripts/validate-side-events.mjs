@@ -72,6 +72,7 @@ for (const value of rsvpUrls) {
 
 assert(!/target:"_blank"(?!,rel:"noopener noreferrer(?: nofollow)?")/.test(bundle), "A new-tab link lacks opener protection");
 assert(html.includes("./assets/hardening.css"), "Mobile hardening stylesheet is not loaded");
+assert(bundle.includes('className:"parent-site-link",href:"/"'), "Parent-site navigation is missing");
 
 const homeOgImage = documentMetaContent(homeHtml, "property", "og:image");
 const homeTwitterImage = documentMetaContent(homeHtml, "name", "twitter:image");

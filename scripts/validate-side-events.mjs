@@ -41,7 +41,14 @@ assert(Number(metaContent("property", "og:image:width")) === pngWidth, "OG width
 assert(Number(metaContent("property", "og:image:height")) === pngHeight, "OG height does not match PNG");
 
 const csp = metaContent("http-equiv", "Content-Security-Policy");
-for (const directive of ["default-src 'self'", "base-uri 'none'", "object-src 'none'", "script-src 'self'", "form-action 'none'"]) {
+for (const directive of [
+  "default-src 'self'",
+  "base-uri 'none'",
+  "object-src 'none'",
+  "script-src 'self' https://static.cloudflareinsights.com",
+  "connect-src 'self'",
+  "form-action 'none'",
+]) {
   assert(csp?.includes(directive), `CSP is missing: ${directive}`);
 }
 assert(metaContent("name", "referrer") === "no-referrer", "Referrer policy must be no-referrer");
@@ -73,6 +80,11 @@ for (const value of rsvpUrls) {
 assert(!/target:"_blank"(?!,rel:"noopener noreferrer(?: nofollow)?")/.test(bundle), "A new-tab link lacks opener protection");
 assert(html.includes("./assets/hardening.css"), "Mobile hardening stylesheet is not loaded");
 assert(bundle.includes('className:"parent-site-link",href:"/"'), "Parent-site navigation is missing");
+assert(
+  bundle.includes("Privacy-first aggregate analytics; no accounts or database."),
+  "SIDECHANNEL analytics disclosure is missing",
+);
+assert(!bundle.includes("No tracking, no accounts, no database."), "Stale no-tracking claim remains");
 
 const homeOgImage = documentMetaContent(homeHtml, "property", "og:image");
 const homeTwitterImage = documentMetaContent(homeHtml, "name", "twitter:image");

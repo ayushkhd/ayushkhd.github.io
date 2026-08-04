@@ -6,7 +6,7 @@ const repoRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const pageDir = resolve(repoRoot, "hacker-summer-camp-events");
 const homeHtml = readFileSync(resolve(repoRoot, "index.html"), "utf8");
 const html = readFileSync(resolve(pageDir, "index.html"), "utf8");
-const bundle = readFileSync(resolve(pageDir, "assets/index-DFad5ci5.js"), "utf8");
+const bundle = readFileSync(resolve(pageDir, "assets/index-eeac2e71.js"), "utf8");
 
 function assert(condition, message) {
   if (!condition) throw new Error(message);

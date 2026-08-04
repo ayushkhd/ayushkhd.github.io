@@ -1,0 +1,24 @@
+/* Prevent long source domains from widening the mobile document. */
+.ev .b[title^="http"] {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  word-break: break-word;
+}
+
+/* Keep the event-details trigger large enough for touch and switch input. */
+.ev-title button {
+  min-height: 24px;
+}
+
+/* The production bundle now renders legends directly inside fieldsets. */
+.fgroup > legend {
+  color: var(--text-faint);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  margin: 0 0 var(--sp-2);
+  padding: 0;
+  text-transform: uppercase;
+}

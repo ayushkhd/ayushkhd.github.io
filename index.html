@@ -521,10 +521,11 @@
 
     .talk-list { display: flex; flex-direction: column; }
     .talk-row {
-      display: grid; grid-template-columns: 92px 1fr; gap: 1.25rem;
-      padding: 0.8rem 0; border-top: 1px solid var(--border); align-items: baseline;
+      display: grid; grid-template-columns: 92px minmax(0, 1fr) auto; gap: 1.25rem;
+      padding: 0.8rem 0; border-top: 1px solid var(--border); align-items: center;
     }
     .talk-row:first-child { border-top: none; }
+    .talk-row > div { min-width: 0; }
     .talk-type {
       font-size: 0.6563rem; letter-spacing: 0.08em; text-transform: uppercase;
       color: var(--phos-dim); font-weight: 600;
@@ -533,6 +534,17 @@
     .talk-type::after { content: "]"; opacity: 0.6; }
     .talk-row h3 { font-size: 0.8438rem; font-weight: 600; color: var(--text-bright); letter-spacing: -0.01em; }
     .talk-row .meta { font-size: 0.7188rem; color: var(--text-dim); }
+    .talk-link {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 36px; padding: 0.3rem 0.65rem;
+      border: 1px solid var(--border-bright); background: var(--bg-panel);
+      font-size: 0.6875rem; font-weight: 600; letter-spacing: 0.05em;
+      color: var(--phos); white-space: nowrap;
+    }
+    .talk-link:hover {
+      border-color: var(--phos-dim); background: var(--phos-faint);
+      text-decoration: none;
+    }
 
     /* =========================================================
        PUBLICATIONS
@@ -554,6 +566,7 @@
     .pub-meta a { font-weight: 600; }
     @media (max-width: 480px) {
       .pub-item, .talk-row { grid-template-columns: 1fr; gap: 0.25rem; }
+      .talk-link { justify-self: start; margin-top: 0.4rem; }
     }
 
     /* =========================================================
@@ -942,66 +955,100 @@
         <div class="talk-list" role="list">
 
           <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">demo</span>
+            <div>
+              <h3><a href="https://www.youtube.com/watch?v=RzoDW8DRPpk" target="_blank" rel="noopener noreferrer">Google Hackathon Winner — GroundTruth AI</a></h3>
+              <p class="meta">Google Gemini Hackathon @ AGI House · <time datetime="2025">2025</time></p>
+            </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=RzoDW8DRPpk" target="_blank" rel="noopener noreferrer" aria-label="Watch Google Hackathon Winner — GroundTruth AI">[link]</a>
+          </article>
+
+          <article class="talk-row reveal" role="listitem">
             <span class="talk-type">talk</span>
             <div>
-              <h3>Embodied Intelligence: Physical AGI</h3>
+              <h3><a href="https://www.youtube.com/watch?v=wyLDpuRmYZc" target="_blank" rel="noopener noreferrer">Embodied Intelligence: Physical AGI</a></h3>
               <p class="meta">MIT × Google AI Summit · Mountain View · <time datetime="2025-09">Sept 2025</time></p>
             </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=wyLDpuRmYZc" target="_blank" rel="noopener noreferrer" aria-label="Watch Embodied Intelligence: Physical AGI">[link]</a>
+          </article>
+
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">panel</span>
+            <div>
+              <h3><a href="https://www.youtube.com/watch?v=CvJStTPykpw" target="_blank" rel="noopener noreferrer">Building Trustworthy AI: Governance, Security &amp; Privacy in the Enterprise</a></h3>
+              <p class="meta">Imagination in Action @ MIT · Cambridge · <time datetime="2025">2025</time></p>
+            </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=CvJStTPykpw" target="_blank" rel="noopener noreferrer" aria-label="Watch Building Trustworthy AI: Governance, Security and Privacy in the Enterprise">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">talk</span>
             <div>
-              <h3>Future of Security Orchestration Automation Response</h3>
+              <h3><a href="https://www.linkedin.com/feed/update/urn:li:activity:7251853380707393536/" target="_blank" rel="noopener noreferrer">Future of Security Orchestration Automation Response</a></h3>
               <p class="meta">A16Z Tech Week · San Francisco · <time datetime="2024-10">Oct 2024</time></p>
             </div>
+            <a class="talk-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7251853380707393536/" target="_blank" rel="noopener noreferrer" aria-label="View Future of Security Orchestration Automation Response">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">panel</span>
             <div>
-              <h3>Future of AI Hardware, with the CTO of Groq</h3>
+              <h3><a href="https://www.youtube.com/watch?v=rRuq9A8s6Tk" target="_blank" rel="noopener noreferrer">Future of AI Hardware, with the CTO of Groq</a></h3>
               <p class="meta">MIT Imagination in Action · Cambridge · <time datetime="2024-04">April 2024</time></p>
             </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=rRuq9A8s6Tk" target="_blank" rel="noopener noreferrer" aria-label="Watch Future of AI Hardware, with the CTO of Groq">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">talk</span>
             <div>
-              <h3>Multimodal AI</h3>
+              <h3><a href="https://youtu.be/itTX0Dz-Cvw?si=GbclXu1JjtxRPcWm&amp;t=126" target="_blank" rel="noopener noreferrer">Multimodal AI</a></h3>
               <p class="meta">MIT Imagination in Action · Cambridge · <time datetime="2024-04">April 2024</time></p>
             </div>
+            <a class="talk-link" href="https://youtu.be/itTX0Dz-Cvw?si=GbclXu1JjtxRPcWm&amp;t=126" target="_blank" rel="noopener noreferrer" aria-label="Watch Multimodal AI">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">talk</span>
             <div>
-              <h3>NeuroLearn and the Future of AI-based Education</h3>
+              <h3><a href="https://www.youtube.com/watch?v=8HHiktUVg9M" target="_blank" rel="noopener noreferrer">NeuroLearn and the Future of AI-based Education</a></h3>
               <p class="meta">TED AI Startup Stage · San Francisco · <time datetime="2023-10">Oct 2023</time></p>
             </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=8HHiktUVg9M" target="_blank" rel="noopener noreferrer" aria-label="Watch NeuroLearn and the Future of AI-based Education">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">panel</span>
             <div>
-              <h3>Security and Privacy Panel</h3>
+              <h3><a href="https://www.youtube.com/watch?v=cWsP91n1mNM" target="_blank" rel="noopener noreferrer">Security and Privacy Panel</a></h3>
               <p class="meta">Imagination in Action @ MIT Media Lab · <time datetime="2022-05">May 2022</time></p>
             </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=cWsP91n1mNM" target="_blank" rel="noopener noreferrer" aria-label="Watch Security and Privacy Panel">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">panel</span>
             <div>
-              <h3>Bitcoin Research and Development Panel</h3>
+              <h3><a href="https://www.youtube.com/watch?v=UIkvHzPIgRM&amp;t=27s" target="_blank" rel="noopener noreferrer">Bitcoin Research and Development Panel</a></h3>
               <p class="meta">MIT Bitcoin Expo @ CSAIL · <time datetime="2022-02">Feb 2022</time></p>
             </div>
+            <a class="talk-link" href="https://www.youtube.com/watch?v=UIkvHzPIgRM&amp;t=27s" target="_blank" rel="noopener noreferrer" aria-label="Watch Bitcoin Research and Development Panel">[link]</a>
+          </article>
+
+          <article class="talk-row reveal" role="listitem">
+            <span class="talk-type">mentor</span>
+            <div>
+              <h3><a href="https://startup.google.com/programs/accelerator/" target="_blank" rel="noopener noreferrer">Technical Mentor, AI Security at Google for Startups</a></h3>
+              <p class="meta">Mentor · <time datetime="2025">2025</time>→<time datetime="2026">2026</time></p>
+            </div>
+            <a class="talk-link" href="https://startup.google.com/programs/accelerator/" target="_blank" rel="noopener noreferrer" aria-label="View Google for Startups Accelerator">[link]</a>
           </article>
 
           <article class="talk-row reveal" role="listitem">
             <span class="talk-type">judge</span>
             <div>
-              <h3>GHacks '25 &amp; '26 · Technical Mentor, AI Security at Google for Startups</h3>
-              <p class="meta">Judge &amp; mentor · <time datetime="2025">2025</time>→<time datetime="2026">2026</time></p>
+              <h3>GHacks '25 &amp; '26 · Google AI Red Team Hackathon</h3>
+              <p class="meta">Judge at Google · <time datetime="2025">2025</time>→<time datetime="2026">2026</time></p>
             </div>
           </article>
 
